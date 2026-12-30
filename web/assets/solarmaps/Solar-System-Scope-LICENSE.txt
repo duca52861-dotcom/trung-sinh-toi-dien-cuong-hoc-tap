@@ -1,0 +1,14 @@
+Solar System Scope — Solar Textures
+https://www.solarsystemscope.com/textures/
+Credit: Solar System Scope, licensed under Creative Commons Attribution 4.0 International.
+https://creativecommons.org/licenses/by/4.0/
+The 2K maps retain their original names. The 4K WebP files are optimized derivatives of the 8K sources and the 4K Venus atmosphere map. Files come from https://www.solarsystemscope.com/textures/download/ followed by the original filename.
+The app projects, shades, scales and composites the maps for the interactive view. These textures use observational data and artistic reconstruction. They are not a live feed or a true-scale photograph.
+Orbital elements, rates and algorithm: NASA/JPL Solar System Dynamics, Approximate Positions of the Planets, Table 1, 1800–2050. https://ssd.jpl.nasa.gov/planets/approx_pos.html
+
+Orbit 4 display derivatives
+The small equirectangular textures in assets/lumen/s0.webp through s9.webp and moon.webp are resized from the credited Solar System Scope surfaces. The Earth thumbnail combines the daylight and cloud maps. Earth inspection and focus use independent animated cloud and daylight layers. The Moon in the calendar uses an artistic projection with approximate phase illumination. The eight disk0.webp through disk7.webp fallback frames in assets/lumen use the same maps and the Orbit projection shader. Changes and scene rendering by Orbit.
+Moon phase comparison data by Fred Espenak, NASA GSFC, https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+
+Orbit 4.2 derivatives
+The eight compressed KTX mip chains in assets/atlas, the Earth night texture in assets/flight/night.webp and the eight stills in assets/flight/arrival-0.webp through arrival-7.webp are compressed or rendered derivatives of the same credited Solar System Scope surfaces. The flight renderer rotates, illuminates and composites one destination at a time. Rescue beacons are fictional task locations.

@@ -1,0 +1,856 @@
+{
+ "version": "4.4.1",
+ "build": 26,
+ "bundleFiles": 140,
+ "distributionSHA256": "628ca4af7804351ce145ba311ea651877425d4008cf43504db0c3bd7831b56e6",
+ "macOS": "26.5.1",
+ "evidence": "Isolated nonpersistent runtime fixtures and a temporary browser profile. No private tasks, backup content or credentials included.",
+ "performance": {
+  "main-free": {
+   "dimensionsAndScale": [
+    1512,
+    982,
+    2
+   ],
+   "processes": [
+    "Orbit",
+    "GPU",
+    "Networking",
+    "WebContent"
+   ],
+   "samples": 1167,
+   "peakMB": 558.6,
+   "visibilityChanges": 5,
+   "surface": null,
+   "phases": [
+    {
+     "phase": "map",
+     "durationMs": 1520,
+     "medianMB": 400.8,
+     "peakMB": 408.4,
+     "callbacksHz": 60.5,
+     "motionHz": 60.53,
+     "frames": 92,
+     "p95ms": 18
+    },
+    {
+     "phase": "launch",
+     "durationMs": 6812,
+     "medianMB": 405.6,
+     "peakMB": 558.6,
+     "callbacksHz": 59.9,
+     "motionHz": 59.89,
+     "frames": 408,
+     "p95ms": 18
+    },
+    {
+     "phase": "cruise",
+     "durationMs": 12504,
+     "medianMB": 355.2,
+     "peakMB": 412.9,
+     "callbacksHz": 60,
+     "motionHz": 59.98,
+     "frames": 750,
+     "p95ms": 18
+    },
+    {
+     "phase": "loop2",
+     "durationMs": 12204,
+     "medianMB": 354.9,
+     "peakMB": 412.9,
+     "callbacksHz": 60,
+     "motionHz": 59.98,
+     "frames": 732,
+     "p95ms": 18
+    },
+    {
+     "phase": "loop3",
+     "durationMs": 12203,
+     "medianMB": 295.0,
+     "peakMB": 303.5,
+     "callbacksHz": 33.7,
+     "motionHz": 33.68,
+     "frames": 411,
+     "p95ms": 35
+    },
+    {
+     "phase": "panorama",
+     "durationMs": 13163,
+     "medianMB": 262.1,
+     "peakMB": 390.1,
+     "callbacksHz": 30,
+     "motionHz": 30.01,
+     "frames": 395,
+     "p95ms": 37
+    },
+    {
+     "phase": "pause",
+     "durationMs": 1833,
+     "medianMB": 340.8,
+     "peakMB": 417.5,
+     "callbacksHz": 14.2,
+     "motionHz": 0.55,
+     "frames": 1,
+     "p95ms": 35
+    },
+    {
+     "phase": "resumed",
+     "durationMs": 24500,
+     "medianMB": 298.4,
+     "peakMB": 333.2,
+     "callbacksHz": 30,
+     "motionHz": 29.96,
+     "frames": 734,
+     "p95ms": 36
+    },
+    {
+     "phase": "released",
+     "durationMs": 1800,
+     "medianMB": 238.0,
+     "peakMB": 356.4,
+     "callbacksHz": 47.8,
+     "motionHz": 0.0,
+     "frames": 0,
+     "p95ms": 35
+    }
+   ],
+   "sustainedSeconds": 81,
+   "visibleFlightSeconds": 81.4,
+   "flightAssets": [
+    "interceptor.webp",
+    "ark.webp"
+   ],
+   "renderedFrames": 3432
+  },
+  "actual-voyage": {
+   "dimensionsAndScale": [
+    1380,
+    910,
+    2
+   ],
+   "processes": [
+    "Orbit",
+    "GPU",
+    "Networking",
+    "WebContent"
+   ],
+   "samples": 640,
+   "peakMB": 515.4,
+   "visibilityChanges": 0,
+   "surface": {
+    "clouds": "4096",
+    "compression": "astc",
+    "detail": "4096",
+    "night": "4096"
+   },
+   "phases": [
+    {
+     "phase": "map",
+     "durationMs": 2001,
+     "medianMB": 373.4,
+     "peakMB": 387.0,
+     "callbacksHz": 60,
+     "motionHz": 59.97,
+     "frames": 120,
+     "p95ms": 18
+    },
+    {
+     "phase": "lock",
+     "durationMs": 2045,
+     "medianMB": 405.0,
+     "peakMB": 513.2,
+     "callbacksHz": 60.1,
+     "motionHz": 0.49,
+     "frames": 1,
+     "p95ms": 18
+    },
+    {
+     "phase": "launch",
+     "durationMs": 6673,
+     "medianMB": 322.1,
+     "peakMB": 462.9,
+     "callbacksHz": 59.9,
+     "motionHz": 59.94,
+     "frames": 400,
+     "p95ms": 18
+    },
+    {
+     "phase": "cruise",
+     "durationMs": 4351,
+     "medianMB": 308.9,
+     "peakMB": 314.4,
+     "callbacksHz": 60.2,
+     "motionHz": 60.22,
+     "frames": 262,
+     "p95ms": 18
+    },
+    {
+     "phase": "sprint",
+     "durationMs": 3050,
+     "medianMB": 295.0,
+     "peakMB": 324.8,
+     "callbacksHz": 60,
+     "motionHz": 60.0,
+     "frames": 183,
+     "p95ms": 18
+    },
+    {
+     "phase": "pause",
+     "durationMs": 1451,
+     "medianMB": 287.2,
+     "peakMB": 288.1,
+     "callbacksHz": 60.6,
+     "motionHz": 0.69,
+     "frames": 1,
+     "p95ms": 18
+    },
+    {
+     "phase": "drop",
+     "durationMs": 6051,
+     "medianMB": 337.3,
+     "peakMB": 409.5,
+     "callbacksHz": 59.2,
+     "motionHz": 59.16,
+     "frames": 358,
+     "p95ms": 18
+    },
+    {
+     "phase": "descent",
+     "durationMs": 4021,
+     "medianMB": 327.6,
+     "peakMB": 336.4,
+     "callbacksHz": 60.2,
+     "motionHz": 60.18,
+     "frames": 242,
+     "p95ms": 18
+    },
+    {
+     "phase": "monsters",
+     "durationMs": 4351,
+     "medianMB": 326.2,
+     "peakMB": 337.8,
+     "callbacksHz": 60,
+     "motionHz": 59.99,
+     "frames": 261,
+     "p95ms": 18
+    },
+    {
+     "phase": "missiles",
+     "durationMs": 4111,
+     "medianMB": 337.8,
+     "peakMB": 345.8,
+     "callbacksHz": 60.1,
+     "motionHz": 60.08,
+     "frames": 247,
+     "p95ms": 18
+    },
+    {
+     "phase": "result",
+     "durationMs": 1545,
+     "medianMB": 318.9,
+     "peakMB": 323.4,
+     "callbacksHz": 60.2,
+     "motionHz": 0.0,
+     "frames": 0,
+     "p95ms": 18
+    },
+    {
+     "phase": "released",
+     "durationMs": 1552,
+     "medianMB": 222.8,
+     "peakMB": 255.4,
+     "callbacksHz": 60.6,
+     "motionHz": 0.0,
+     "frames": 0,
+     "p95ms": 18
+    }
+   ]
+  },
+  "actual-switches": {
+   "dimensionsAndScale": [
+    1512,
+    982,
+    2
+   ],
+   "processes": [
+    "Orbit",
+    "GPU",
+    "Networking",
+    "WebContent"
+   ],
+   "samples": 140,
+   "peakMB": 560.7,
+   "visibilityChanges": 0,
+   "surface": {
+    "clouds": "4096",
+    "compression": "astc",
+    "detail": "4096",
+    "night": "4096"
+   },
+   "phases": [
+    {
+     "phase": "map",
+     "durationMs": 1580,
+     "medianMB": 461.3,
+     "peakMB": 466.3,
+     "callbacksHz": 60.1,
+     "motionHz": 60.13,
+     "frames": 95,
+     "p95ms": 18
+    },
+    {
+     "phase": "zoom",
+     "durationMs": 1190,
+     "medianMB": 548.1,
+     "peakMB": 558.3,
+     "callbacksHz": 58,
+     "motionHz": 0.84,
+     "frames": 1,
+     "p95ms": 18
+    },
+    {
+     "phase": "lock",
+     "durationMs": 1671,
+     "medianMB": 556.6,
+     "peakMB": 560.7,
+     "callbacksHz": 59.2,
+     "motionHz": 0.6,
+     "frames": 1,
+     "p95ms": 19
+    },
+    {
+     "phase": "end",
+     "durationMs": 1571,
+     "medianMB": 456.1,
+     "peakMB": 510.7,
+     "callbacksHz": 59.8,
+     "motionHz": 0.64,
+     "frames": 1,
+     "p95ms": 18
+    }
+   ]
+  }
+ },
+ "launchOptimization": {
+  "baselineBuild25": [
+   {
+    "test": "free",
+    "peakMB": 675.7,
+    "visibilityChanges": 2
+   },
+   {
+    "test": "base-again",
+    "peakMB": 665.6,
+    "visibilityChanges": 0
+   },
+   {
+    "test": "base-third",
+    "peakMB": 674.9,
+    "visibilityChanges": 0
+   }
+  ],
+  "build26BeforeInstall": [
+   {
+    "test": "optimized-fast",
+    "peakMB": 581.1,
+    "visibilityChanges": 0
+   },
+   {
+    "test": "optimized-home",
+    "peakMB": 530.7,
+    "visibilityChanges": 0
+   },
+   {
+    "test": "optimized-late",
+    "peakMB": 553.8,
+    "visibilityChanges": 0
+   }
+  ]
+ },
+ "nativeChecks": {
+  "free": {
+   "active": {
+    "count": 9,
+    "checks": [
+     "empty vault",
+     "explains saved time",
+     "cancellation keeps paused session",
+     "no battle on deletion",
+     "keeps focus time exactly once",
+     "undo does not restart clock or duplicate history",
+     "deleting another task leaves active mission running",
+     "active mission removed from inspector",
+     "unrelated free flight is preserved"
+    ]
+   },
+   "endless": {
+    "count": 20,
+    "checks": [
+     "empty vault",
+     "untimed by default",
+     "stopwatch without deadline",
+     "launch with no battle",
+     "one flight renderer",
+     "wide flight shows stopwatch",
+     "flight always moves",
+     "no expiry after three hours",
+     "pause freezes canvas and time",
+     "clock in map dock and release",
+     "nav paused",
+     "paused remount is static",
+     "resume skips intro",
+     "covered window freezes",
+     "still art keeps time",
+     "no second timer",
+     "never loads any battle assets",
+     "manual ending",
+     "ends once with active duration",
+     "no victory on free flight"
+    ]
+   },
+   "erase": {
+    "count": 11,
+    "checks": [
+     "empty vault",
+     "confirm with cancel selected",
+     "cancel preserves selection and data",
+     "deletes one marker and row",
+     "other tasks and pins unchanged",
+     "correct remaining count",
+     "inline restore",
+     "completed item is removable",
+     "restoring a completed item preserves completion",
+     "no recurrence spawned by deletion",
+     "repeating task retains steps and rule"
+    ]
+   },
+   "legacy": {
+    "count": 7,
+    "checks": [
+     "empty vault",
+     "old saved countdown is untouched on boot",
+     "explicit switch offered",
+     "carries one active second, not the paused day",
+     "switch launches a single flight",
+     "single entry for both modes",
+     "running countdown keeps accumulated seconds"
+    ]
+   },
+   "orbit": {
+    "count": 7,
+    "checks": [
+     "empty vault",
+     "no space enemy or score",
+     "no ship asset or combatant",
+     "one surface target",
+     "first volley wounds",
+     "second volley defeats",
+     "single monster result only"
+    ]
+   },
+   "startup": {
+    "count": 7,
+    "checks": [
+     "empty vault",
+     "25-hour simulation and boot",
+     "restored straight into cruise",
+     "paused startup preserves elapsed time",
+     "calendar credits span days",
+     "one session, exact totals",
+     "reject invalid stopwatch"
+    ]
+   },
+   "timed": {
+    "count": 8,
+    "checks": [
+     "empty vault",
+     "explicit duration still available",
+     "optional countdown still works",
+     "timer ends normally, free default returns",
+     "linked task duration preserved",
+     "discard does not log",
+     "home action starts endless flight",
+     "cancel free flight"
+    ]
+   }
+  },
+  "planets": {
+   "0-arrive": {
+    "count": 24,
+    "world": 0,
+    "arrivalSeconds": 20.12,
+    "stillHash": 958297922,
+    "creature": 0
+   },
+   "1-arrive": {
+    "count": 24,
+    "world": 1,
+    "arrivalSeconds": 19.83,
+    "stillHash": 3901729730,
+    "creature": 1
+   },
+   "2-arrive": {
+    "count": 24,
+    "world": 2,
+    "arrivalSeconds": 19.85,
+    "stillHash": 4013201175,
+    "creature": 0
+   },
+   "3-arrive": {
+    "count": 24,
+    "world": 3,
+    "arrivalSeconds": 19.83,
+    "stillHash": 1341638287,
+    "creature": 1
+   },
+   "4-arrive": {
+    "count": 24,
+    "world": 4,
+    "arrivalSeconds": 19.82,
+    "stillHash": 1685904266,
+    "creature": 0
+   },
+   "5-arrive": {
+    "count": 24,
+    "world": 5,
+    "arrivalSeconds": 19.83,
+    "stillHash": 1513011649,
+    "creature": 1
+   },
+   "6-arrive": {
+    "count": 24,
+    "world": 6,
+    "arrivalSeconds": 21.95,
+    "stillHash": 917590986,
+    "creature": 0
+   },
+   "7-arrive": {
+    "count": 24,
+    "world": 7,
+    "arrivalSeconds": 19.82,
+    "stillHash": 2052361941,
+    "creature": 1
+   }
+  },
+  "cases": {
+   "0-extend": {
+    "count": 20
+   },
+   "2-expired": {
+    "count": 25
+   },
+   "2-replay": {
+    "count": 21
+   },
+   "2-replay-skip": {
+    "count": 20
+   },
+   "4-paused": {
+    "count": 11
+   },
+   "5-pinned": {
+    "count": 25
+   },
+   "6-skip": {
+    "count": 17
+   },
+   "7-quiet": {
+    "count": 17
+   }
+  },
+  "assignment": 16,
+  "extra": 19,
+  "accept": 33
+ },
+ "samePlanetDifferentTasks": [
+  {
+   "kind": 1,
+   "models": [
+    "manta.webp"
+   ],
+   "visible": "Quái vật có cánh"
+  },
+  {
+   "kind": 0,
+   "models": [
+    "titan.webp"
+   ],
+   "visible": "Quái vật bọc giáp"
+  }
+ ],
+ "cover": {
+  "frozenMs": 471,
+  "totalSeconds": 20.319
+ },
+ "nativeAssertions": 485,
+ "browserReload": [
+  "still mode uses static fighter, no countdown",
+  "running restart resumes at the right time",
+  "paused restart stays paused",
+  "home stopwatch and state",
+  "navigation shows elapsed time",
+  "save and reopen exactly one stopwatch entry",
+  "escape preserves the editor draft",
+  "soft deletion survives restart",
+  "recover original task with all steps",
+  "cancel on map",
+  "map undo returns selection",
+  "write failure rolls back both clock and task",
+  "retry stores elapsed time and deletion in one commit",
+  "four days and no rollover",
+  "discard stays discarded on reboot"
+ ],
+ "browserSizes": [
+  "1291x910-3-skip",
+  "1380x910-2-still",
+  "1512x982-7-still",
+  "780x570-2-skip",
+  "780x570-5-long"
+ ],
+ "suites": [
+  "interaction",
+  "advanced",
+  "daily",
+  "pause",
+  "rest",
+  "scene",
+  "repeat",
+  "core",
+  "inspect"
+ ],
+ "clockUnitTests": 8,
+ "clockTimeZones": [
+  "Asia/Ho_Chi_Minh",
+  "America/New_York",
+  "Australia/Lord_Howe"
+ ],
+ "syntheticDayBoundaryTest": "2026 local year, no UI ticks, verified each local day independently.",
+ "timingRetest": {
+  "planet": 1,
+  "initialSeconds": 23.58,
+  "timingThresholdSeconds": 23.5,
+  "note": "Initial test while browser checks also ran, repeated with the original timing limit.",
+  "repeatSeconds": 19.83
+ },
+ "timeline": {
+  "worlds": 8,
+  "poses": 9512,
+  "chapters": 12,
+  "uniqueCities": 8,
+  "uniquePosters": 8,
+  "scoreChanges": 1,
+  "monstersPerMission": 1,
+  "art": 15
+ },
+ "clock90MinSimulated": {
+  "frames": 324000,
+  "seconds": 5400,
+  "synthetic": true,
+  "samples": [
+   81000,
+   81000,
+   81000,
+   48600,
+   32400
+  ],
+  "wraps": 473,
+  "maxRadiansPerFrame": 0.012391837689303742,
+  "period": 12
+ },
+ "movies": {
+  "earth": {
+   "name": "Orbit-4.3-Tran-chien-Trai-Dat.mp4",
+   "sha256": "28b1d969b8e5b77e563e088ee62dba368e4c3f92164271b37eb0ef205eed02f6",
+   "dimensions": [
+    1920,
+    1080
+   ],
+   "codec": "h264",
+   "duration": 23.0,
+   "frames": 1380,
+   "averageRate": "60/1",
+   "audio": false,
+   "oneShotEndDifferentFromStart": true
+  },
+  "saturn": {
+   "name": "Orbit-4.3-Tran-chien-Sao-Tho.mp4",
+   "sha256": "a9b253913da5af8f48cd4f8bc3a369f3b11f6946adf6a57bf050712e5342a0da",
+   "dimensions": [
+    1920,
+    1080
+   ],
+   "codec": "h264",
+   "duration": 23.0,
+   "frames": 1380,
+   "averageRate": "60/1",
+   "audio": false,
+   "oneShotEndDifferentFromStart": true
+  },
+  "journey": {
+   "name": "Orbit-4.3-Giai-cuu-Cang-Lam-Hai.mp4",
+   "sha256": "4581911c4984d5ded9b6d4b10013aca5a26b5fc7fafc6b8875fdcacfe7ca4af0",
+   "dimensions": [
+    1920,
+    1080
+   ],
+   "codec": "h264",
+   "duration": 41.6,
+   "frames": 2496,
+   "averageRate": "60/1",
+   "audio": false,
+   "oneShotEndDifferentFromStart": true
+  },
+  "mac": {
+   "name": "Orbit-4.3-Tren-Mac.mp4",
+   "sha256": "dcb72ffe3d6c3b44da6df7ce27f531d0961ad4d788c5a0e606c93b94ccfaed0b",
+   "dimensions": [
+    1440,
+    900
+   ],
+   "codec": "h264",
+   "duration": 49.33401,
+   "frames": 1780,
+   "averageRate": "53400/1481",
+   "audio": false,
+   "capture": {
+    "method": "WKWebView, temporary nonpersistent vault, same view resources as installed Orbit",
+    "eventsMS": [
+     [
+      "system",
+      982
+     ],
+     [
+      "globe",
+      4713
+     ],
+     [
+      "scan",
+      6559
+     ],
+     [
+      "engines",
+      9906
+     ],
+     [
+      "step",
+      17136
+     ],
+     [
+      "panorama",
+      19197
+     ],
+     [
+      "work",
+      23484
+     ],
+     [
+      "step",
+      25012
+     ],
+     [
+      "complete",
+      26415
+     ],
+     [
+      "arrival",
+      46434
+     ]
+    ],
+    "renderedFrames": 658,
+    "rawFrameCount": 1810,
+    "lostSnapshots": 0,
+    "rawMaxGap": 0.1173,
+    "trimStart": 1.472,
+    "removedSingleBlankSnapshots": 4,
+    "deliveredFrames": 1780,
+    "maxGapSeconds": 0.11833,
+    "frameRate": "variable"
+   }
+  },
+  "free": {
+   "name": "Orbit-4.4-Tap-trung-tu-do.mp4",
+   "sha256": "775838f8c67a8bb2ef778cb8e5c6f1689414a11acd9b1844ca7c8f93e6155cc9",
+   "dimensions": [
+    1440,
+    900
+   ],
+   "codec": "h264",
+   "duration": 33.535,
+   "frames": 789,
+   "averageRate": "157800/6707",
+   "audio": false,
+   "capture": {
+    "method": "WKWebView, temporary nonpersistent vault, same view resources as installed Orbit",
+    "eventsMS": [
+     [
+      "focus",
+      100
+     ],
+     [
+      "launch",
+      2969
+     ],
+     [
+      "panorama",
+      11402
+     ],
+     [
+      "pause",
+      16414
+     ],
+     [
+      "resume",
+      17808
+     ],
+     [
+      "end",
+      20984
+     ],
+     [
+      "history",
+      22097
+     ],
+     [
+      "select",
+      28394
+     ],
+     [
+      "confirm",
+      30110
+     ],
+     [
+      "undo available",
+      30189
+     ],
+     [
+      "restored",
+      32021
+     ]
+    ],
+    "renderedFrames": 627,
+    "rawFrameCount": 801,
+    "lostSnapshots": 0,
+    "rawMaxGap": 0.1333,
+    "trimStart": 0.59,
+    "removedSingleBlankSnapshots": 1,
+    "deliveredFrames": 789,
+    "maxGapSeconds": 0.13333,
+    "frameRate": "variable"
+   }
+  }
+ },
+ "unchangedCityOnlyComparison": "Orbit-4.3-Tam-thanh-pho.mp4",
+ "joins": [
+  "launch to cruise pixel-identical unencoded endpoints",
+  "loop pixel-identical unencoded endpoints",
+  "cruise to return pixel-identical unencoded endpoints"
+ ],
+ "loop": {
+  "frames": 720,
+  "fps": 60.0,
+  "seam_ratio": 1.0072,
+  "duplicate_steps": 0,
+  "issues": []
+ },
+ "dateLocal": "2026-12-28T13:30"
+}

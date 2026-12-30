@@ -1,0 +1,729 @@
+{
+ "version": "4.3.1",
+ "build": 24,
+ "bundleFiles": 138,
+ "macOS": "26.5.1",
+ "distributionSHA256": "2915b5777fd03573a777cee8ca3096537c4a55a55a16397634388edf7a98b961",
+ "evidence": "Installed Orbit Mac build with nonpersistent sample fixtures. No personal tasks, storage contents or credentials in this file.",
+ "timeline": {
+  "worlds": 8,
+  "poses": 9512,
+  "chapters": 14,
+  "uniqueCities": 8,
+  "uniquePosters": 8,
+  "scoreChanges": 2,
+  "monstersPerMission": 1,
+  "art": 16
+ },
+ "routes": {
+  "0-arrive": {
+   "checks": 24,
+   "arrivalSeconds": 19.83,
+   "planet": 0,
+   "opponent": 0,
+   "lastFrameHash": 958297922
+  },
+  "1-arrive": {
+   "checks": 24,
+   "arrivalSeconds": 19.83,
+   "planet": 1,
+   "opponent": 1,
+   "lastFrameHash": 3901729730
+  },
+  "2-arrive": {
+   "checks": 24,
+   "arrivalSeconds": 19.9,
+   "planet": 2,
+   "opponent": 0,
+   "lastFrameHash": 4013201175
+  },
+  "3-arrive": {
+   "checks": 24,
+   "arrivalSeconds": 20.52,
+   "planet": 3,
+   "opponent": 1,
+   "lastFrameHash": 1341638287
+  },
+  "4-arrive": {
+   "checks": 24,
+   "arrivalSeconds": 19.83,
+   "planet": 4,
+   "opponent": 0,
+   "lastFrameHash": 1685904266
+  },
+  "5-arrive": {
+   "checks": 24,
+   "arrivalSeconds": 19.81,
+   "planet": 5,
+   "opponent": 1,
+   "lastFrameHash": 1513011649
+  },
+  "6-arrive": {
+   "checks": 24,
+   "arrivalSeconds": 19.84,
+   "planet": 6,
+   "opponent": 0,
+   "lastFrameHash": 917590986
+  },
+  "7-arrive": {
+   "checks": 24,
+   "arrivalSeconds": 19.84,
+   "planet": 7,
+   "opponent": 1,
+   "lastFrameHash": 2052361941
+  },
+  "0-immediate": {
+   "checks": 26,
+   "arrivalSeconds": 26.19,
+   "planet": 0,
+   "opponent": 0,
+   "lastFrameHash": 958297922
+  },
+  "1-extend": {
+   "checks": 20,
+   "arrivalSeconds": 0.01,
+   "planet": 1,
+   "opponent": null,
+   "lastFrameHash": null
+  },
+  "2-expired": {
+   "checks": 25,
+   "arrivalSeconds": 20.71,
+   "planet": 2,
+   "opponent": 0,
+   "lastFrameHash": 4013201175
+  },
+  "3-skip": {
+   "checks": 17,
+   "arrivalSeconds": 0.01,
+   "planet": 3,
+   "opponent": null,
+   "lastFrameHash": null
+  },
+  "4-paused": {
+   "checks": 11,
+   "arrivalSeconds": null,
+   "planet": 4,
+   "opponent": null,
+   "lastFrameHash": null
+  },
+  "5-replay": {
+   "checks": 21,
+   "arrivalSeconds": 0.01,
+   "planet": 5,
+   "opponent": null,
+   "lastFrameHash": null
+  },
+  "5-replay-skip": {
+   "checks": 20,
+   "arrivalSeconds": 0.01,
+   "planet": 5,
+   "opponent": null,
+   "lastFrameHash": null
+  },
+  "6-quiet": {
+   "checks": 17,
+   "arrivalSeconds": 0,
+   "planet": 6,
+   "opponent": null,
+   "lastFrameHash": null
+  },
+  "7-pinned": {
+   "checks": 25,
+   "arrivalSeconds": 19.84,
+   "planet": 7,
+   "opponent": 1,
+   "lastFrameHash": 2052361941
+  }
+ },
+ "checks": {
+  "accept": 33,
+  "edge/extra": 19,
+  "assignment": 16
+ },
+ "twoDifferentTasksOnEarth": [
+  {
+   "kind": 1,
+   "models": [
+    "manta.webp"
+   ],
+   "visible": "Quái vật có cánh"
+  },
+  {
+   "kind": 0,
+   "models": [
+    "titan.webp"
+   ],
+   "visible": "Quái vật bọc giáp"
+  }
+ ],
+ "namedAssertions": 442,
+ "covered": {
+  "approachSeconds": 20.305,
+  "pauseMs": 472
+ },
+ "regressionSuites": [
+  "interaction",
+  "advanced",
+  "daily",
+  "pause",
+  "rest",
+  "scene",
+  "repeat",
+  "core",
+  "inspect"
+ ],
+ "browserCases": [
+  "1291x910-3-skip",
+  "1380x910-2-still",
+  "1512x982-7-still",
+  "780x570-2-skip",
+  "780x570-5-long"
+ ],
+ "installedAppFootprintMB": {
+  "single-normal": {
+   "size": [
+    1380,
+    910,
+    2
+   ],
+   "processes": [
+    "Orbit",
+    "GPU",
+    "Networking",
+    "WebContent"
+   ],
+   "samples": 669,
+   "peakMB": 515.7,
+   "visibilityChanges": 0,
+   "atlas": {
+    "clouds": "4096",
+    "compression": "astc",
+    "detail": "4096",
+    "night": "4096"
+   },
+   "phases": [
+    {
+     "phase": "map",
+     "medianMB": 341.1,
+     "peakMB": 387.6,
+     "callbacks": 120,
+     "moves": 120,
+     "callbackHz": 60,
+     "motionFPS": 59.97,
+     "p95ms": 18,
+     "hidden": false
+    },
+    {
+     "phase": "lock",
+     "medianMB": 392.9,
+     "peakMB": 497.4,
+     "callbacks": 123,
+     "moves": 1,
+     "callbackHz": 60,
+     "motionFPS": 0.49,
+     "p95ms": 19,
+     "hidden": false
+    },
+    {
+     "phase": "launch",
+     "medianMB": 295.8,
+     "peakMB": 444.6,
+     "callbacks": 399,
+     "moves": 399,
+     "callbackHz": 59.8,
+     "motionFPS": 59.78,
+     "p95ms": 22,
+     "hidden": false
+    },
+    {
+     "phase": "cruise",
+     "medianMB": 282.0,
+     "peakMB": 290.2,
+     "callbacks": 261,
+     "moves": 261,
+     "callbackHz": 60,
+     "motionFPS": 59.97,
+     "p95ms": 20,
+     "hidden": false
+    },
+    {
+     "phase": "sprint",
+     "medianMB": 296.4,
+     "peakMB": 303.3,
+     "callbacks": 183,
+     "moves": 183,
+     "callbackHz": 60,
+     "motionFPS": 60.0,
+     "p95ms": 20,
+     "hidden": false
+    },
+    {
+     "phase": "pause",
+     "medianMB": 279.4,
+     "peakMB": 288.4,
+     "callbacks": 88,
+     "moves": 1,
+     "callbackHz": 60.6,
+     "motionFPS": 0.69,
+     "p95ms": 20,
+     "hidden": false
+    },
+    {
+     "phase": "drop",
+     "medianMB": 339.4,
+     "peakMB": 408.3,
+     "callbacks": 360,
+     "moves": 360,
+     "callbackHz": 59.5,
+     "motionFPS": 59.49,
+     "p95ms": 22,
+     "hidden": false
+    },
+    {
+     "phase": "descent",
+     "medianMB": 337.8,
+     "peakMB": 346.5,
+     "callbacks": 242,
+     "moves": 242,
+     "callbackHz": 60.2,
+     "motionFPS": 60.18,
+     "p95ms": 20,
+     "hidden": false
+    },
+    {
+     "phase": "monsters",
+     "medianMB": 330.9,
+     "peakMB": 347.0,
+     "callbacks": 166,
+     "moves": 166,
+     "callbackHz": 38.2,
+     "motionFPS": 38.15,
+     "p95ms": 35,
+     "hidden": false
+    },
+    {
+     "phase": "missiles",
+     "medianMB": 338.8,
+     "peakMB": 347.5,
+     "callbacks": 123,
+     "moves": 123,
+     "callbackHz": 29.9,
+     "motionFPS": 29.92,
+     "p95ms": 37,
+     "hidden": false
+    },
+    {
+     "phase": "result",
+     "medianMB": 299.4,
+     "peakMB": 328.7,
+     "callbacks": 61,
+     "moves": 0,
+     "callbackHz": 30.5,
+     "motionFPS": 0.0,
+     "p95ms": 39,
+     "hidden": false
+    },
+    {
+     "phase": "released",
+     "medianMB": 225.5,
+     "peakMB": 225.6,
+     "callbacks": 61,
+     "moves": 0,
+     "callbackHz": 30.6,
+     "motionFPS": 0.0,
+     "p95ms": 37,
+     "hidden": false
+    }
+   ]
+  },
+  "single-large": {
+   "size": [
+    1512,
+    982,
+    2
+   ],
+   "processes": [
+    "Orbit",
+    "GPU",
+    "Networking",
+    "WebContent"
+   ],
+   "samples": 676,
+   "peakMB": 519.8,
+   "visibilityChanges": 0,
+   "atlas": {
+    "clouds": "4096",
+    "compression": "astc",
+    "detail": "4096",
+    "night": "4096"
+   },
+   "phases": [
+    {
+     "phase": "map",
+     "medianMB": 379.4,
+     "peakMB": 381.4,
+     "callbacks": 120,
+     "moves": 120,
+     "callbackHz": 60,
+     "motionFPS": 59.97,
+     "p95ms": 22,
+     "hidden": false
+    },
+    {
+     "phase": "lock",
+     "medianMB": 396.5,
+     "peakMB": 508.7,
+     "callbacks": 122,
+     "moves": 1,
+     "callbackHz": 59.7,
+     "motionFPS": 0.49,
+     "p95ms": 20,
+     "hidden": false
+    },
+    {
+     "phase": "launch",
+     "medianMB": 346.5,
+     "peakMB": 480.5,
+     "callbacks": 401,
+     "moves": 401,
+     "callbackHz": 60.1,
+     "motionFPS": 60.11,
+     "p95ms": 19,
+     "hidden": false
+    },
+    {
+     "phase": "cruise",
+     "medianMB": 307.8,
+     "peakMB": 313.5,
+     "callbacks": 262,
+     "moves": 262,
+     "callbackHz": 60.2,
+     "motionFPS": 60.19,
+     "p95ms": 20,
+     "hidden": false
+    },
+    {
+     "phase": "sprint",
+     "medianMB": 315.4,
+     "peakMB": 327.4,
+     "callbacks": 183,
+     "moves": 183,
+     "callbackHz": 59.9,
+     "motionFPS": 59.94,
+     "p95ms": 19,
+     "hidden": false
+    },
+    {
+     "phase": "pause",
+     "medianMB": 309.8,
+     "peakMB": 310.7,
+     "callbacks": 87,
+     "moves": 1,
+     "callbackHz": 60,
+     "motionFPS": 0.69,
+     "p95ms": 19,
+     "hidden": false
+    },
+    {
+     "phase": "drop",
+     "medianMB": 361.1,
+     "peakMB": 455.5,
+     "callbacks": 357,
+     "moves": 357,
+     "callbackHz": 59,
+     "motionFPS": 59.01,
+     "p95ms": 20,
+     "hidden": false
+    },
+    {
+     "phase": "descent",
+     "medianMB": 351.3,
+     "peakMB": 359.7,
+     "callbacks": 240,
+     "moves": 240,
+     "callbackHz": 59.7,
+     "motionFPS": 59.67,
+     "p95ms": 19,
+     "hidden": false
+    },
+    {
+     "phase": "monsters",
+     "medianMB": 351.8,
+     "peakMB": 363.4,
+     "callbacks": 261,
+     "moves": 261,
+     "callbackHz": 60,
+     "motionFPS": 59.99,
+     "p95ms": 19,
+     "hidden": false
+    },
+    {
+     "phase": "missiles",
+     "medianMB": 358.6,
+     "peakMB": 364.5,
+     "callbacks": 210,
+     "moves": 210,
+     "callbackHz": 51.1,
+     "motionFPS": 51.09,
+     "p95ms": 34,
+     "hidden": false
+    },
+    {
+     "phase": "result",
+     "medianMB": 301.0,
+     "peakMB": 354.7,
+     "callbacks": 61,
+     "moves": 0,
+     "callbackHz": 30.5,
+     "motionFPS": 0.0,
+     "p95ms": 37,
+     "hidden": false
+    },
+    {
+     "phase": "released",
+     "medianMB": 230.2,
+     "peakMB": 236.9,
+     "callbacks": 55,
+     "moves": 0,
+     "callbackHz": 27.5,
+     "motionFPS": 0.0,
+     "p95ms": 75,
+     "hidden": false
+    }
+   ]
+  },
+  "single-map": {
+   "size": [
+    1512,
+    982,
+    2
+   ],
+   "processes": [
+    "Orbit",
+    "GPU",
+    "Networking",
+    "WebContent"
+   ],
+   "samples": 142,
+   "peakMB": 583.3,
+   "visibilityChanges": 0,
+   "atlas": {
+    "clouds": "4096",
+    "compression": "astc",
+    "detail": "4096",
+    "night": "4096"
+   },
+   "phases": [
+    {
+     "phase": "map",
+     "medianMB": 487.8,
+     "peakMB": 505.0,
+     "callbacks": 95,
+     "moves": 95,
+     "callbackHz": 60.1,
+     "motionFPS": 60.05,
+     "p95ms": 18,
+     "hidden": false
+    },
+    {
+     "phase": "zoom",
+     "medianMB": 562.6,
+     "peakMB": 583.3,
+     "callbacks": 70,
+     "moves": 1,
+     "callbackHz": 58.8,
+     "motionFPS": 0.84,
+     "p95ms": 18,
+     "hidden": false
+    },
+    {
+     "phase": "lock",
+     "medianMB": 575.3,
+     "peakMB": 580.9,
+     "callbacks": 100,
+     "moves": 1,
+     "callbackHz": 59.8,
+     "motionFPS": 0.6,
+     "p95ms": 19,
+     "hidden": false
+    },
+    {
+     "phase": "end",
+     "medianMB": 456.1,
+     "peakMB": 535.0,
+     "callbacks": 95,
+     "moves": 1,
+     "callbackHz": 60.4,
+     "motionFPS": 0.64,
+     "p95ms": 18,
+     "hidden": false
+    }
+   ]
+  }
+ },
+ "movies": {
+  "earth": {
+   "name": "Orbit-4.3-Tran-chien-Trai-Dat.mp4",
+   "sha256": "b3eedc6c87376e14b3caf44bb4430f30fd4be1b4bbf2066f75ca55a6c0ffbe5e",
+   "dimensions": [
+    1920,
+    1080
+   ],
+   "codec": "h264",
+   "duration": 23.0,
+   "frames": 1380,
+   "averageRate": "60/1",
+   "audio": false,
+   "checkWarnings": [
+    "Possible jump across the loop seam"
+   ],
+   "loop": false
+  },
+  "saturn": {
+   "name": "Orbit-4.3-Tran-chien-Sao-Tho.mp4",
+   "sha256": "1a24bdde3e5db7632b5147b003ae6bae705bd0035ad211406f236dfc6643d9db",
+   "dimensions": [
+    1920,
+    1080
+   ],
+   "codec": "h264",
+   "duration": 23.0,
+   "frames": 1380,
+   "averageRate": "60/1",
+   "audio": false,
+   "checkWarnings": [
+    "Possible jump across the loop seam"
+   ],
+   "loop": false
+  },
+  "journey": {
+   "name": "Orbit-4.3-Giai-cuu-Cang-Lam-Hai.mp4",
+   "sha256": "dbcb73af910007dcdd648e936ab44e9286127aa609116dbd72ce0f44c40d5e8c",
+   "dimensions": [
+    1920,
+    1080
+   ],
+   "codec": "h264",
+   "duration": 41.6,
+   "frames": 2496,
+   "averageRate": "60/1",
+   "audio": false,
+   "checkWarnings": [
+    "Possible jump across the loop seam"
+   ],
+   "loop": false
+  },
+  "worlds": {
+   "name": "Orbit-4.3-Tam-thanh-pho.mp4",
+   "sha256": "3bc57e7050a8cd88ed8ccfb173d0b00edf8cea8b83e318557a4a6de75f5ae41a",
+   "dimensions": [
+    1920,
+    1080
+   ],
+   "codec": "h264",
+   "duration": 20.0,
+   "frames": 1200,
+   "averageRate": "60/1",
+   "audio": false,
+   "checkWarnings": [],
+   "loop": false
+  },
+  "mac": {
+   "name": "Orbit-4.3-Tren-Mac.mp4",
+   "sha256": "0ca6c8d686b0e196764bf27622e5e5f613f0f09d96b3a9d2fe42a8d7745e8dae",
+   "dimensions": [
+    1440,
+    900
+   ],
+   "codec": "h264",
+   "duration": 49.96901,
+   "frames": 1732,
+   "averageRate": "1039200/30001",
+   "audio": false
+  }
+ },
+ "reelDetails": {
+  "method": "WKWebView of isolated sample data, same web assets as Mac app",
+  "eventsMS": [
+   [
+    "system",
+    890
+   ],
+   [
+    "globe",
+    4594
+   ],
+   [
+    "scan",
+    6449
+   ],
+   [
+    "engines",
+    9545
+   ],
+   [
+    "step",
+    16796
+   ],
+   [
+    "panorama",
+    18851
+   ],
+   [
+    "work",
+    23148
+   ],
+   [
+    "step",
+    24675
+   ],
+   [
+    "complete",
+    26079
+   ],
+   [
+    "arrival",
+    46336
+   ]
+  ],
+  "flightFramesBeforeCompletion": 690,
+  "rawFrameCount": 1764,
+  "lostSnapshots": 0,
+  "rawMaxGap": 0.133,
+  "trimStart": 1.45,
+  "removedSingleBlankSnapshots": 3,
+  "deliveredFrames": 1732,
+  "maxGapSeconds": 0.13167,
+  "frameRate": "variable"
+ },
+ "seams": [
+  "launch to cruise pixel-identical unencoded endpoints",
+  "loop pixel-identical unencoded endpoints",
+  "cruise to return pixel-identical unencoded endpoints"
+ ],
+ "cruiseValidation": {
+  "frames": 720,
+  "fps": 60.0,
+  "seconds": 12.0,
+  "seam_ratio": 1.0069,
+  "duplicate_steps": 0,
+  "issues": []
+ },
+ "timeline90MinSynthetic": {
+  "frames": 324000,
+  "seconds": 5400,
+  "synthetic": true,
+  "samples": [
+   81000,
+   81000,
+   81000,
+   48600,
+   32400
+  ],
+  "wraps": 473,
+  "maxRadiansPerFrame": 0.012391837689303742,
+  "period": 12
+ },
+ "capturedLocal": "2026-12-27T17:29"
+}

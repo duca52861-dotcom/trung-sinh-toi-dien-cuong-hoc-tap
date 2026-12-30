@@ -1,0 +1,27 @@
+ await wait(1200);await measure('map',2000);
+ q('.planet[data-slot="2"]').click();
+ await until(()=>Number(q('.globeStage canvas')?.dataset.detail)>=2048,'surface');
+ await wait(990);q('.rescueRow[data-id="demo1"]').click();await wait(700);
+ await measure('lock',2040);
+ report.atlas={...q('.globeStage canvas').dataset};
+ report.worldRes=[q('.globeStage canvas').dataset.detail,q('.globeStage canvas').dataset.clouds,q('.globeStage canvas').width];
+ q('.missionAccept').click();await until(()=>Mission.readout()?.loaded,'engine');
+ window.orbitTrack=()=>Mission.readout()?.frames;
+ await measure('launch',6670);
+ await wait(700);await measure('cruise',4350);
+ report.flight=Mission.readout();
+ D.timer.until=Date.now()+40000;await tick();await measure('sprint',3050);
+ await actions.flightPause();await wait(330);await measure('pause',1450);
+ await actions.flightPause();
+ for (const s of task('demo1').steps.filter(i=>!i.done))await actions.flightStep(s.id);
+ await actions.flightComplete();await until(()=>Mission.readout()?.exit>=0,'jump out');
+ await measure('drop',6050);
+ await measure('descent',4020);report.drop=Mission.readout();
+ await measure('monsters',4350);await measure('missiles',4110);
+ report.battle=Mission.readout();await until(()=>q('.flightResult'),'arrival');await measure('result',1540);
+ report.onWorld=q('.flightResult')?.dataset.world;report.endRoute=q('.landingArt')?.dataset.world;
+ go('notes');await wait(1980);await measure('released',1550);
+ report.errors=window.__orbitErrors;
+ report.ok=!report.errors&&report.phases[0].moves>5&&report.phases[3].moves>40&&report.phases[5].moves<=2&&!report.flight.failed&&!Mission.readout()&&task('demo1').done;
+}catch(e){report.failure=String(e)}
+return report;

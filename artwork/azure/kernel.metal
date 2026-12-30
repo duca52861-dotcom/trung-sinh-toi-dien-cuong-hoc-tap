@@ -1,0 +1,2 @@
+kernel void animate(Photo ship [[texture(0)]],Photo carrier [[texture(1)]],Photo sky [[texture(2)]],Photo stream [[texture(3)]],Photo globe [[texture(4)]],Photo cities [[texture(5)]],Photo rear [[texture(6)]],Photo altitude [[texture(7)]],Photo skyline [[texture(8)]],Photo creature [[texture(9)]],Photo eruption [[texture(10)]],texture2d<float,access::write> dst [[texture(11)]],constant float4 *u [[buffer(0)]],uint2 id [[thread_position_in_grid]]) {
+ vec2 uv=(float2(id)+.5)/u[0].xy;

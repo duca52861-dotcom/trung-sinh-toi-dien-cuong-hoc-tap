@@ -1,0 +1,63 @@
+/* One continuous sky. Only the navigation and instruments sit above it. */
+html[data-orbit-fullscreen] body.host #bar{padding-left:clamp(24px,3.6vw,78px)}
+body[data-page=system],body.light[data-page=system]{background:#030610;overflow:hidden;height:100dvh;overscroll-behavior:none;--controls-edge:clamp(16px,2.3vw,55px)}
+body[data-page=system]:before,body.light[data-page=system]:before,body[data-page=system].starTheater:before{
+ opacity:1;background:linear-gradient(180deg,#020511cf 0,#04091750 24%,#02041336 58%,#020511ae 100%),radial-gradient(ellipse at 50% 50%,#0c1d3770,#040a18a8 65%,#010410de 100%),url(assets/veil.webp) center/cover;
+}
+body[data-page=system] #bar{background:transparent;z-index:12}
+body[data-page=system] #view{position:fixed;inset:0;overflow:hidden}
+body[data-page=system] .system,body[data-page=system] .spaceField{width:100%;max-width:none;display:block;align-self:stretch;justify-self:stretch;position:absolute;inset:0;margin:0;padding:0;border:0;border-radius:0;background:none;overflow:hidden;height:auto}
+body[data-page=system] .systemPlot{position:absolute;inset:75px 0 15px;width:auto;height:auto;aspect-ratio:auto;margin:0;overflow:hidden}
+body.starTheater[data-page=system] .systemPlot{inset:0}
+body.starTheater .system:before{display:none}
+body[data-page=system] .systemPlot .tracks{stroke:#a8c3eb51;stroke-width:.87;overflow:visible}
+.systemPlot .tracks circle{vector-effect:non-scaling-stroke}
+.systemPlot .planet .planetLabel{font:500 clamp(12px,1vw,16px)/1.24 var(--body);height:auto;padding:4px 9px 4px 10px;gap:7px;color:#eef4ff;background:#070e1dce;border:1px solid #b9d9ff24;box-shadow:0 1px 9px #0002;text-shadow:0 1px 4px #020610}
+.systemPlot .planet .planetLabel span{max-width:clamp(98px,13vw,242px)}
+.systemPlot .planet .planetLabel b{font-size:.82em;font-variant-numeric:tabular-nums}
+.systemPlot .planet.current .planetLabel{background:#08162bda;border-color:#90b6de80}
+.systemPlot .planet:focus-visible{outline:2px solid #b1ddff;outline-offset:6px}
+.systemPlot .planet .emptyMark{position:absolute;pointer-events:none;inset:50% auto auto 50%;width:25px;height:25px;border-radius:50%;display:grid;place-items:center;transform:translate(-50%,-50%);background:#0309158c;color:white;box-shadow:0 0 12px #a8d6ff3d;border:1px solid #e3f5ff8c;z-index:5;opacity:0;transition:opacity .14s}
+.systemPlot .planet:is(:hover,:focus-visible) .emptyMark{opacity:1}
+.systemPlot .planet .lunar{width:21%;background:radial-gradient(ellipse at 78% 50%,transparent 12%,#10132340 48%,#020308e6 72%),url(assets/solarmaps/2k_moon.jpg) center center/cover;box-shadow:0 0 4px #abc2e148}
+.systemPlot .core{
+ background:radial-gradient(circle at 48% 45%,#ffed9c58,transparent 54%,#ff8b2526 65%,#fff6b7b0 71%),url(assets/solarmaps/2k_sun.jpg) 31% 55%/190% auto;
+ box-shadow:inset 0 0 6px 2px #ffeda6,0 0 4px 1px #ffd976,0 0 16px 4px #ffad38c2,0 0 50px 14px #ff832383,0 0 108px 32px #f976193b,0 0 207px 48px #ffad340f;
+}
+.systemPlot .core:after{opacity:.2;height:1px;left:-135%;width:370%;background:linear-gradient(90deg,transparent,#ffbb6436,#fff2ac,#ffbb6436,transparent);box-shadow:none}
+.systemPlot .core i{display:none}
+.systemPlot .core b{inset:-22%;background:repeating-conic-gradient(from 12deg,#ffce6025,transparent 2.5deg,#fff8c63b 5.5deg,#f5981d14 8.5deg);mask-image:radial-gradient(circle,transparent 40%,#fffe 48%,transparent 70%);animation-duration:64s}
+body[data-page=system] .spaceField .mapfoot{min-height:0;position:absolute;z-index:7;inset:auto var(--controls-edge) max(16px,2.5vh) var(--controls-edge);padding:0;margin:0;display:flex;flex-wrap:nowrap;justify-content:flex-end;align-items:center;gap:8px;pointer-events:none}
+.system .mapfoot>*{pointer-events:auto}
+
+
+
+.system .orbitControls,.system .systemPages{display:flex;align-items:center;gap:1px;background:#0c1627b8;border:1px solid #bfdbfe30;border-radius:22px;padding:2px;box-shadow:inset 0 1px #fff1,0 4px 16px #0002}
+.system .orbitControls button,.system .systemPages button{color:#d9e7fc;font-size:12px;line-height:1;width:27px;min-width:27px;height:27px;border-radius:50%}
+.system .orbitControls .i,.system .systemPages .i{width:14px;height:14px}
+.system .orbitControls .orbitSpeed{width:32px;border-radius:16px}
+.system .systemPages span{font-size:11px;white-space:nowrap;letter-spacing:.01em;color:#d9e8fb;font-variant-numeric:tabular-nums}
+.system .systemPages span:empty{display:none}
+.system .orbitControls i{margin-inline:1px;height:12px}
+.solarIdentity{display:flex;align-items:center;gap:9px;color:var(--sub);margin:0 0 16px;font-size:14px}
+.solarIdentity i{width:15px;height:15px;border-radius:50%;background:radial-gradient(at 30% 20%,white,var(--bodyColor) 32%,#081122 92%);box-shadow:0 0 8px color-mix(in srgb,var(--bodyColor),transparent 68%)}
+@media(max-width:1080px){.systemPlot .planet .planetLabel{font-size:12px;padding:3px 7px;gap:5px}}
+@media(max-height:680px){body[data-page=system] .systemPlot{inset:70px 0 8px}}
+@media(max-width:735px){body[data-page=system] .systemPlot{inset:55px 0 98px}body[data-page=system] .spaceField .mapfoot{bottom:81px}.systemPlot .planet .planetLabel{font-size:11px;padding:2px 6px}.systemPlot .planet .planetLabel span{max-width:16vw}.starTheater[data-page=system] .spaceField .mapfoot{bottom:16px}}
+
+/* Shared orbital renderer at inspection scale. */
+.exhibit .objectInfo{width:calc(var(--space) - 8vw)}
+.exhibit .objectInfo h2{width:100%;max-width:100%}
+.systemPlot .core.starReady{background:none;box-shadow:0 0 22px 3px #ffaf4c88,0 0 84px 25px #f9781e55,0 0 175px 45px #ff822215}
+.systemPlot .core.starReady i,.systemPlot .core.starReady b,.systemPlot .core.starReady:after{display:none}
+/* Blend the stellar survey with the existing dust lanes without rendering a
+   full-screen blur or re-rasterizing the background on every frame. */
+body[data-page=system]:before,body.light[data-page=system]:before,body[data-page=system].starTheater:before{
+ background:linear-gradient(180deg,#020510b3 0%,#03051321 26%,#02041112 68%,#0204106b 100%),radial-gradient(ellipse at 48% 50%,#080f2545,#040a1870 68%,#010410cc 100%),url(assets/solarmaps/4k_stars_milky_way.webp) center center/cover,url(assets/veil.webp) center 48%/cover;
+ background-blend-mode:normal,normal,screen,normal
+}
+.systemPlot .core.starReady{box-shadow:0 0 10px 3px #ffcb74af,0 0 24px 6px #ff9b456a,0 0 86px 25px #f9781e54,0 0 185px 45px #ff82221a}
+.systemPlot .solarStarCanvas{filter:brightness(1.15) saturate(.98)}
+.systemPlot .planet[data-body="2"] .sphere.textured{box-shadow:0 0 11px #67b8ff48}
+.systemPlot .planet[data-body="7"] .sphere.textured{box-shadow:0 0 14px #3d68fc36}
+.systemPlot .planet[data-body="6"] .sphere.textured{box-shadow:0 0 14px #96ebf428}

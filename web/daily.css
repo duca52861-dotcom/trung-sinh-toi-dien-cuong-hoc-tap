@@ -1,0 +1,96 @@
+/* Time-sensitive status stays next to the existing map controls. */
+.system .mapfoot .dayDock{margin-right:auto;display:flex;align-items:center;gap:8px;color:#e4effe}
+.dayOpen,.dayTimer{height:34px;border:1px solid #bfdbfe30;background:#0a1426ce;color:#e3eeff;box-shadow:inset 0 1px #fff1,0 4px 16px #0002;border-radius:22px;padding:0 13px;font-size:13px;font-weight:500;gap:8px;white-space:nowrap}
+.dayOpen:hover,.dayTimer:hover{background:#192a43}
+.dayOpen .i,.dayTimer{color:#afd7ff}
+.dayTotal{min-width:18px;height:18px;display:grid;place-items:center;padding:0 4px;background:#9bcaff21;color:#b8dbff;font:600 11px/1 var(--body);border-radius:10px;font-variant-numeric:tabular-nums}
+.dayTotal:empty{display:none}
+.dayOpen[data-late=true] .dayTotal{color:#ffb59c;background:#fe835828}
+.dayTimer{font-variant-numeric:tabular-nums}
+.starTheater .dayDock{display:none!important}
+.systemPlot .planet .planetLabel b.alertNum{color:#b5c7e1}
+.systemPlot .planet[data-deadline="1"] .planetLabel b{color:#ffd798}
+.systemPlot .planet[data-deadline="2"] .planetLabel b{color:#ffab92}
+.systemPlot .planet[data-deadline="2"] .planetLabel{border-color:#ff8c6e77;box-shadow:0 0 14px #f85b301a,inset 0 0 9px #e0602412}
+.systemPlot .planet[data-deadline="2"] .planetLabel:before{content:"";width:5px;height:5px;border-radius:50%;background:#ff997d;box-shadow:0 0 7px 1px #ff865e99}
+.systemPlot .planet[data-deadline="1"] .planetLabel{border-color:#eebe735f}
+.dialogBody .cycleFields select,.optionRow .choice>span,.paletteDialog .choice>span,.monthReport span{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;min-width:0}
+.optionRow .choice,.paletteDialog .choice,.choice>span{min-width:0}
+.optionRow .choice i{flex:none}
+.optionRow{gap:3px}
+.archiveHead,.monthReport h3{font-size:14px;font-weight:590;line-height:1.35;margin:17px 0 9px}
+.archiveHead{padding:14px 10px 0;border-top:1px solid var(--line);color:var(--sub)}
+.reminderInfo{margin-top:14px}
+.scenePref{margin:0 0 14px}
+.planetNote{max-width:100%;display:flex;justify-content:flex-start;color:#aecff8;text-align:left;margin-top:8px;padding:5px 1px;font-size:13px}
+.planetNote span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.planetNote:hover{color:white}
+.planetNote svg{flex:none}
+.monthReport{margin:20px 0;padding:1px 0 0;border-top:1px solid var(--line)}
+.monthReport>div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 20px;color:var(--sub);font-size:13px;padding:6px 0}
+.monthReport strong{color:var(--text);font-weight:530}
+.monthReport i{grid-column:1 / -1;display:block;height:3px;border-radius:2px;background:linear-gradient(to right,var(--ink) var(--size),var(--line) var(--size))}
+dialog.dayDesk{width:min(580px,92vw);border-radius:22px;--accent-desk:#afd9ff;--late:#ffaf97}
+body:not(.light) dialog.dayDesk{--card:#0b101b;--top:#121c2d;background:linear-gradient(154deg,#131e30 0,#0b121f 45%,#0a101c 90%);border:1px solid #cfdeff30;box-shadow:0 22px 100px #0009,inset 0 1px #d1e9ff0c}
+.light dialog.dayDesk{--accent-desk:#215d98;--late:#aa3b26}
+.dayDesk .dialogTop{padding:21px 25px 12px}
+.dayDesk .dialogTop h2{font-size:23px;letter-spacing:-.045em}
+.dayDesk .dialogBody{padding:6px 25px 12px}
+.dailyTabs{display:flex;align-items:center;gap:4px;border-bottom:1px solid var(--stroke)}
+.dailyTabs .segment{padding:6px 12px;height:42px;color:var(--sub);font-size:14px;white-space:nowrap}
+.dailyTabs .segment.active{color:var(--accent-desk)}
+.dailyTabs .segment.active:after{background:var(--accent-desk)}
+.daySummary,.dayMessage,.deskFoot{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.daySummary{padding-top:20px;font-size:14px}
+.daySummary strong{font-size:18px;font-weight:590;letter-spacing:-.036em}
+.daySummary span{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--sub)}
+.dayMessage{position:sticky;top:62px;z-index:1;border-radius:9px;background:var(--top);border:1px solid var(--stroke);padding:1px 12px;margin-top:12px;font-size:13px}
+.dayMessage button{font-size:13px;white-space:nowrap}
+.dayGroup{margin-top:17px}
+.dayGroup h3{font-size:13px;font-weight:540;color:var(--accent-desk);margin:0 0 4px}
+.dayGroup:has(.isLate) h3,.dayRow.isLate .dayDue{color:var(--late)}
+.dayRow{position:relative;display:flex;align-items:center;gap:8px;min-height:64px;padding:6px 0;border-top:1px solid var(--line)}
+.dayGroup h3+.dayRow{border-top:0}
+.dayText{min-width:0;flex:1;display:flex;align-items:flex-start;flex-direction:column;text-align:left;gap:3px;padding:6px 4px;font-size:15px;line-height:1.36}
+.dayText:hover strong,.dayDue:hover{color:var(--accent-desk)}
+.dayText strong,.dayText small{width:100%;display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dayText strong{font-weight:500}
+.dayText small{font-size:12px;color:var(--sub)}
+.dayCheck{width:21px;height:21px;flex:none;border:1.5px solid #8fa4be;border-radius:50%;color:transparent}
+.dayCheck:is(:hover,:focus-visible){color:var(--accent-desk);border-color:currentColor}
+.dayDue{max-width:108px;font-size:12px;font-weight:480;line-height:1.42;min-height:35px;color:var(--sub);font-variant-numeric:tabular-nums}
+.dayRun{color:var(--accent-desk);background:var(--fill);border:1px solid var(--stroke)}
+.dayRun:hover{border-color:var(--accent-desk)}
+.dayRun svg{fill:currentColor}
+.deskFoot{padding-top:7px;margin-top:17px;border-top:1px solid var(--stroke)}
+.deskFoot button{gap:6px;font-size:13px}
+.dayDesk .no-results{padding:36px 0 23px}
+@media(max-width:735px){
+ .dayDesk .dialogBody{padding-inline:13px}.dayRow{gap:4px}.dayDue{max-width:63px}
+ .dailyTabs .segment{font-size:12px;padding:5px 7px}
+ .dayOpen,.dayTimer{padding:0 9px}.dayTimer svg{display:none}
+ .dayDock:has(.dayTimer) .dayOpen span{display:none}
+ .dayRow .ib{width:29px;height:29px}
+}
+
+.focusPlanetActive .landscape button.lit span{background:#ffffff59;box-shadow:none}
+.dayDesk .dayText small:empty{display:none}
+button.dayText:focus-visible,button.dayDue:focus-visible{outline-offset:1px}
+
+.projectSub{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.projectFiles{pointer-events:auto;height:29px;gap:6px;color:#deebfa;border:1px solid #c2ddff38;border-radius:20px;background:#0c1929ac;font-size:12px;padding:0 11px}
+.projectFiles:hover{background:#21324a}
+.naturalView .projectSub{display:none}
+.resourceOwner{display:flex;align-items:center;gap:9px;font-weight:540;color:var(--sub);overflow-wrap:anywhere}
+.resourceOwner i{width:9px;height:9px;border-radius:50%;flex:none}
+.resourceHeading{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:43px;border-bottom:1px solid var(--line);margin:15px 0 7px}
+.resourceHeading h3{font-size:15px;font-weight:570;margin:0}
+.resourceHeading button{font-size:13px}
+.resourceRow{display:flex;gap:5px;align-items:center}
+.resourceRow a{display:flex;gap:12px;align-items:center;padding:10px;border-radius:10px;width:100%;min-width:0;color:var(--text);font-weight:480}
+.resourceRow a:hover{background:var(--hover)}
+.resourceRow a span{min-width:0;flex:1;overflow-wrap:anywhere}
+.resourceRow a small{display:block;font-size:12px}
+.resourceRow a svg{flex:none;color:var(--blue)}
+.resources .hint{padding:8px 0}
+@media(max-width:735px){.projectSub{gap:5px}.projectFiles{padding:0 7px;font-size:11px}}

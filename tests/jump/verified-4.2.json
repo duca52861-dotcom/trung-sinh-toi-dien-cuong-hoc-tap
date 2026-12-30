@@ -1,0 +1,569 @@
+{
+ "version": "4.2",
+ "build": 22,
+ "macOS": "26.5.1",
+ "bundleFiles": 122,
+ "distributionSHA256": "a950095d749aac7c60f7e9f85e63886c3d124bb6eec1844d8e39cdf8565b201e",
+ "data": "Nonpersistent test fixtures only. No personal tasks or backup data in this report.",
+ "physicalFootprint": {
+  "installed-regular": {
+   "size": [
+    1380,
+    910,
+    2
+   ],
+   "visibilityChanges": 0,
+   "surface": {
+    "clouds": "4096",
+    "compression": "astc",
+    "detail": "4096",
+    "night": "4096"
+   },
+   "peakMB": 498.7,
+   "phases": [
+    {
+     "segment": "map",
+     "medianMB": 343.0,
+     "peakMB": 394.3,
+     "callbacks": 120,
+     "moves": 120,
+     "fps": 59.97,
+     "p95ms": 21,
+     "hidden": false
+    },
+    {
+     "segment": "lock",
+     "medianMB": 390.1,
+     "peakMB": 407.9,
+     "callbacks": 123,
+     "moves": 1,
+     "fps": 0.49,
+     "p95ms": 19,
+     "hidden": false
+    },
+    {
+     "segment": "launch",
+     "medianMB": 330.7,
+     "peakMB": 441.4,
+     "callbacks": 401,
+     "moves": 401,
+     "fps": 60.1,
+     "p95ms": 19,
+     "hidden": false
+    },
+    {
+     "segment": "cruise",
+     "medianMB": 317.6,
+     "peakMB": 323.0,
+     "callbacks": 261,
+     "moves": 261,
+     "fps": 59.97,
+     "p95ms": 19,
+     "hidden": false
+    },
+    {
+     "segment": "sprint",
+     "medianMB": 305.4,
+     "peakMB": 307.9,
+     "callbacks": 183,
+     "moves": 183,
+     "fps": 59.92,
+     "p95ms": 18,
+     "hidden": false
+    },
+    {
+     "segment": "pause",
+     "medianMB": 302.9,
+     "peakMB": 305.3,
+     "callbacks": 88,
+     "moves": 1,
+     "fps": 0.69,
+     "p95ms": 20,
+     "hidden": false
+    },
+    {
+     "segment": "drop",
+     "medianMB": 305.1,
+     "peakMB": 362.7,
+     "callbacks": 425,
+     "moves": 425,
+     "fps": 59.74,
+     "p95ms": 20,
+     "hidden": false
+    },
+    {
+     "segment": "result",
+     "medianMB": 297.7,
+     "peakMB": 301.3,
+     "callbacks": 93,
+     "moves": 0,
+     "fps": 0.0,
+     "p95ms": 18,
+     "hidden": false
+    },
+    {
+     "segment": "released",
+     "medianMB": 221.0,
+     "peakMB": 235.9,
+     "callbacks": 94,
+     "moves": 0,
+     "fps": 0.0,
+     "p95ms": 18,
+     "hidden": false
+    }
+   ]
+  },
+  "installed-max": {
+   "size": [
+    1512,
+    982,
+    2
+   ],
+   "visibilityChanges": 0,
+   "surface": {
+    "clouds": "4096",
+    "compression": "astc",
+    "detail": "4096",
+    "night": "4096"
+   },
+   "peakMB": 544.3,
+   "phases": [
+    {
+     "segment": "map",
+     "medianMB": 366.4,
+     "peakMB": 421.6,
+     "callbacks": 120,
+     "moves": 120,
+     "fps": 59.97,
+     "p95ms": 20,
+     "hidden": false
+    },
+    {
+     "segment": "lock",
+     "medianMB": 422.0,
+     "peakMB": 535.1,
+     "callbacks": 123,
+     "moves": 1,
+     "fps": 0.49,
+     "p95ms": 19,
+     "hidden": false
+    },
+    {
+     "segment": "launch",
+     "medianMB": 301.0,
+     "peakMB": 456.6,
+     "callbacks": 401,
+     "moves": 401,
+     "fps": 60.08,
+     "p95ms": 19,
+     "hidden": false
+    },
+    {
+     "segment": "cruise",
+     "medianMB": 292.4,
+     "peakMB": 297.9,
+     "callbacks": 260,
+     "moves": 260,
+     "fps": 59.76,
+     "p95ms": 21,
+     "hidden": false
+    },
+    {
+     "segment": "sprint",
+     "medianMB": 303.4,
+     "peakMB": 310.8,
+     "callbacks": 184,
+     "moves": 184,
+     "fps": 60.25,
+     "p95ms": 19,
+     "hidden": false
+    },
+    {
+     "segment": "pause",
+     "medianMB": 289.7,
+     "peakMB": 296.4,
+     "callbacks": 88,
+     "moves": 1,
+     "fps": 0.69,
+     "p95ms": 20,
+     "hidden": false
+    },
+    {
+     "segment": "drop",
+     "medianMB": 296.5,
+     "peakMB": 351.5,
+     "callbacks": 426,
+     "moves": 426,
+     "fps": 59.89,
+     "p95ms": 19,
+     "hidden": false
+    },
+    {
+     "segment": "result",
+     "medianMB": 327.9,
+     "peakMB": 331.7,
+     "callbacks": 93,
+     "moves": 0,
+     "fps": 0.0,
+     "p95ms": 18,
+     "hidden": false
+    },
+    {
+     "segment": "released",
+     "medianMB": 227.2,
+     "peakMB": 268.5,
+     "callbacks": 94,
+     "moves": 0,
+     "fps": 0.0,
+     "p95ms": 20,
+     "hidden": false
+    }
+   ]
+  },
+  "installed-stress": {
+   "size": [
+    1512,
+    982,
+    2
+   ],
+   "visibilityChanges": 0,
+   "surface": {
+    "clouds": "4096",
+    "compression": "astc",
+    "detail": "4096",
+    "night": "4096"
+   },
+   "peakMB": 566.8,
+   "phases": [
+    {
+     "segment": "map",
+     "medianMB": 486.0,
+     "peakMB": 492.8,
+     "callbacks": 95,
+     "moves": 95,
+     "fps": 60.01,
+     "p95ms": 18,
+     "hidden": false
+    },
+    {
+     "segment": "zoom",
+     "medianMB": 543.1,
+     "peakMB": 563.4,
+     "callbacks": 70,
+     "moves": 1,
+     "fps": 0.84,
+     "p95ms": 18,
+     "hidden": false
+    },
+    {
+     "segment": "lock",
+     "medianMB": 562.9,
+     "peakMB": 566.8,
+     "callbacks": 100,
+     "moves": 1,
+     "fps": 0.6,
+     "p95ms": 18,
+     "hidden": false
+    },
+    {
+     "segment": "end",
+     "medianMB": 444.1,
+     "peakMB": 500.8,
+     "callbacks": 95,
+     "moves": 1,
+     "fps": 0.64,
+     "p95ms": 18,
+     "hidden": false
+    }
+   ]
+  }
+ },
+ "basic": {
+  "checks": 33,
+  "stages": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "additionalChecks": 19,
+  "occludedApproachSeconds": 8.268
+ },
+ "worlds": [
+  {
+   "index": 0,
+   "seconds": 7.51,
+   "checks": 14,
+   "sampleHash": 856040683,
+   "litSamples": 1139
+  },
+  {
+   "index": 1,
+   "seconds": 7.51,
+   "checks": 14,
+   "sampleHash": 2968380133,
+   "litSamples": 1157
+  },
+  {
+   "index": 2,
+   "seconds": 7.5,
+   "checks": 14,
+   "sampleHash": 3066677970,
+   "litSamples": 1083
+  },
+  {
+   "index": 3,
+   "seconds": 7.53,
+   "checks": 14,
+   "sampleHash": 1260817408,
+   "litSamples": 1049
+  },
+  {
+   "index": 4,
+   "seconds": 7.52,
+   "checks": 14,
+   "sampleHash": 3303640233,
+   "litSamples": 1216
+  },
+  {
+   "index": 5,
+   "seconds": 7.53,
+   "checks": 14,
+   "sampleHash": 3163046485,
+   "litSamples": 1171
+  },
+  {
+   "index": 6,
+   "seconds": 7.52,
+   "checks": 14,
+   "sampleHash": 4136522089,
+   "litSamples": 961
+  },
+  {
+   "index": 7,
+   "seconds": 7.51,
+   "checks": 14,
+   "sampleHash": 3720154535,
+   "litSamples": 1098
+  }
+ ],
+ "otherRoutes": {
+  "0-immediate": {
+   "checks": 16,
+   "seconds": 13.87,
+   "label": null
+  },
+  "7-pinned": {
+   "checks": 15,
+   "seconds": 7.55,
+   "label": null
+  },
+  "4-paused": {
+   "checks": 11,
+   "seconds": null,
+   "label": "Tàu mẹ nhận tín hiệu"
+  },
+  "1-extend": {
+   "checks": 16,
+   "seconds": 0.01,
+   "label": null
+  },
+  "2-expired": {
+   "checks": 14,
+   "seconds": 0.01,
+   "label": null
+  },
+  "6-quiet": {
+   "checks": 13,
+   "seconds": 0,
+   "label": null
+  },
+  "3-skip": {
+   "checks": 13,
+   "seconds": 0.01,
+   "label": null
+  },
+  "2-launch": {
+   "checks": 9,
+   "seconds": null,
+   "label": "Tàu mẹ nhận tín hiệu"
+  },
+  "5-launch-mid": {
+   "checks": 8,
+   "seconds": null,
+   "label": "Rời khoang phóng"
+  },
+  "5-warp": {
+   "checks": 8,
+   "seconds": null,
+   "label": "Nhảy không gian"
+  },
+  "5-cruise": {
+   "checks": 8,
+   "seconds": null,
+   "label": "Bay tới Sao Thổ"
+  }
+ },
+ "appRecording": {
+  "events": [
+   [
+    "system",
+    895
+   ],
+   [
+    "globe",
+    4667
+   ],
+   [
+    "scan",
+    6488
+   ],
+   [
+    "engines",
+    9673
+   ],
+   [
+    "step",
+    17624
+   ],
+   [
+    "panorama",
+    22876
+   ],
+   [
+    "work",
+    35982
+   ],
+   [
+    "step",
+    40306
+   ],
+   [
+    "pause",
+    45428
+   ],
+   [
+    "resume",
+    48413
+   ],
+   [
+    "complete",
+    52430
+   ],
+   [
+    "arrival",
+    60416
+   ]
+  ],
+  "rawFrames": 2196,
+  "rawSeconds": 65.45,
+  "rate": "VFR"
+ },
+ "loop": {
+  "size": [
+   1920,
+   1080
+  ],
+  "frames": 720,
+  "fps": 60.0,
+  "seconds": 12.0,
+  "codec": "h264",
+  "pixels": "yuv420p",
+  "median": 5.0519,
+  "p95": 7.1018,
+  "peak": 7.503,
+  "seam": 7.2825,
+  "near": 7.2467,
+  "seam_ratio": 1.0049,
+  "bend": 7.6628,
+  "neighbor_bend": 7.4992,
+  "duplicate_steps": 0,
+  "duplicate_indices": [],
+  "regions": {
+   "helmet": {
+    "seam": 5.513,
+    "near": 5.5455,
+    "ratio": 0.9941,
+    "bend": 3.8228,
+    "neighbor_bend": 3.4747
+   },
+   "engines": {
+    "seam": 5.9533,
+    "near": 5.8164,
+    "ratio": 1.0235,
+    "bend": 4.4809,
+    "neighbor_bend": 4.2163
+   }
+  },
+  "grid_alerts": [],
+  "issues": []
+ },
+ "headlessTests": [
+  "interaction",
+  "advanced",
+  "daily",
+  "pause",
+  "rest",
+  "scene",
+  "repeat",
+  "core",
+  "inspect"
+ ],
+ "movies": {
+  "Orbit-4.2-Ba-doan-1080p60/01-Roi-tau-me.mp4": {
+   "sha256": "1c463f3b023fa2e00afe207f0037549d22d8302669187170dea34efdf1acb132",
+   "seconds": 6.6,
+   "codec_name": "h264",
+   "width": 1920,
+   "height": 1080,
+   "avg_frame_rate": "60/1",
+   "nb_frames": "396"
+  },
+  "Orbit-4.2-Ba-doan-1080p60/02-Buoc-nhay-Loop.mp4": {
+   "sha256": "e5b824311a70eb0d374fc933ac1bb494812c138d8f8a8b8043ae8a35d2897d49",
+   "seconds": 12.0,
+   "codec_name": "h264",
+   "width": 1920,
+   "height": 1080,
+   "avg_frame_rate": "60/1",
+   "nb_frames": "720"
+  },
+  "Orbit-4.2-Ba-doan-1080p60/03-Tiep-vien-Sao-Tho.mp4": {
+   "sha256": "bf2570942e0378b7aeea57f92aff72aed118b811e4433386538bc86185ba97c9",
+   "seconds": 7.5,
+   "codec_name": "h264",
+   "width": 1920,
+   "height": 1080,
+   "avg_frame_rate": "60/1",
+   "nb_frames": "450"
+  },
+  "Orbit-4.2-Tam-diem-den.mp4": {
+   "sha256": "d9c164daa0bce987df3df20850a841f0187a7e1ddce03e0d723b419b641a122e",
+   "seconds": 12.0,
+   "codec_name": "h264",
+   "width": 1920,
+   "height": 1080,
+   "avg_frame_rate": "60/1",
+   "nb_frames": "720"
+  },
+  "Orbit-4.2-Tiep-vien-Sao-Tho.mp4": {
+   "sha256": "1b57620ab1dbd459c2df00adf0dde17a671604dee5e8ef7a907c81e43c24a4b6",
+   "seconds": 26.1,
+   "codec_name": "h264",
+   "width": 1920,
+   "height": 1080,
+   "avg_frame_rate": "60/1",
+   "nb_frames": "1566"
+  },
+  "Orbit-4.2-Tren-Mac.mp4": {
+   "sha256": "6b71359c9cc01470b03c5588bcf4f572694a97210e7e1970df1b87935afbfad2",
+   "seconds": 63.5,
+   "codec_name": "h264",
+   "width": 1440,
+   "height": 900,
+   "avg_frame_rate": "42880/1271",
+   "nb_frames": "2144"
+  }
+ }
+}

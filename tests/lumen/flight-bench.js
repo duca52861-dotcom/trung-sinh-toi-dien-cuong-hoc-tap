@@ -1,0 +1,23 @@
+ await wait(1450);await measure('system',2000);
+ q('.planet[data-slot="2"]').click();
+ await until(()=>q('.globeStage canvas')?.dataset.detail==='4096','4K');
+ await wait(1180);await measure('beacon',2130);
+ q('.rescueRow[data-id="demo1"]').click();await wait(604);
+ q('.missionAccept').click();await until(()=>q('.destinationGlobe canvas')?.dataset.clouds==='2048','planet');
+ report.driver=q('.hyperdrive').dataset.driver;
+ report.sizeFX=[q('.hyperdrive').width,q('.hyperdrive').height];
+ await wait(420);await measure('launch',2400);
+ await wait(1720);await measure('cruise',4270);
+ D.timer.until=Date.now()+42000;await tick();await measure('sprint',3520);
+ q('.flightPause').click();await until(()=>!D.timer.until,'pause');
+ await wait(500);await measure('paused',2040);
+ q('.flightPause').click();await until(()=>D.timer.until,'continue');
+ await wait(260);q('.flightFinish').click();
+ await until(()=>q('.missionLimit[open]'),'confirmation');
+ q('.missionLimit button[type="submit"]').click();
+ await until(()=>q('.flightResult'),'arrival');
+ await wait(900);await measure('arrival',2380);
+ report.errors=window.__orbitErrors;
+ report.ok=!report.errors&&report.phases[0].moves>5&&report.driver==='gl'&&report.phases[3].moves>100&&report.phases[5].moves<=2;
+}catch(e){report.failure=String(e)}
+return report;

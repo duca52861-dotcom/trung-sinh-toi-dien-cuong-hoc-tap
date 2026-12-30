@@ -1,0 +1,131 @@
+.focusPlanetActive > .sky {
+  visibility: hidden;
+}
+
+.focusPlanetBackdrop {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 66% 42%, color-mix(in srgb, var(--focus-tint) 14%, transparent), transparent 35%),
+    radial-gradient(ellipse at 80% 95%, #182b45 0%, #0a1220 42%, #030509 80%);
+}
+
+.focusPlanetBackdrop canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.focusPlanetBackdrop::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, #03050991, #03050922 48%, transparent 68%),
+    linear-gradient(180deg, #030509c4 0%, transparent 27%, transparent 69%, var(--bg) 100%);
+}
+
+.light .focusPlanetBackdrop::after {
+  background:
+    linear-gradient(90deg, #03050991, #03050922 48%, transparent 68%),
+    linear-gradient(180deg, #030509c4, transparent 27%, transparent 92%, var(--bg));
+}
+
+.scene > .focusPlanetArt {
+  position: absolute;
+  inset: 0 -2% 0 45%;
+  margin: 0;
+  container-type: size;
+  pointer-events: none;
+}
+
+.focusPlanetCanvas {
+  position: absolute;
+  top: 46%;
+  left: 54%;
+  width: min(100cqw, 76cqh, 565px);
+  height: auto;
+  aspect-ratio: 1;
+  translate: -50% -50%;
+}
+
+.focusPlanetRinged .focusPlanetCanvas {
+  left: 50%;
+  width: min(100cqw, 103cqh, 720px);
+}
+
+.focusPlanetIdentity {
+  position: absolute;
+  left: 5%;
+  bottom: clamp(37px, 6.4vh, 75px);
+  max-width: min(95% - 240px, 310px);
+  padding-left: 15px;
+  border-inline-start: 1px solid #c0d7f76b;
+  color: #f2f6ff;
+  text-shadow: 0 1px 14px #03070d, 0 1px 5px #03070d;
+}
+
+.focusPlanetIdentity span,
+.focusPlanetIdentity strong {
+  display: block;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.focusPlanetIdentity span {
+  margin-bottom: 4px;
+  color: #c4d6ee;
+  font-size: 12px;
+  font-weight: 540;
+  letter-spacing: .055em;
+}
+
+.focusPlanetIdentity strong {
+  font-size: clamp(15px, 1.42vw, 23px);
+  font-weight: 520;
+  line-height: 1.25;
+}
+
+@media (max-width: 1000px) {
+  .focusPlanetIdentity {
+    bottom: 80px;
+    max-width: 73%;
+  }
+}
+
+@media (max-width: 735px) {
+  .scene > .focusPlanetArt {
+    inset: 62px 0 auto 24%;
+    height: 48%;
+  }
+
+  .focusPlanetCanvas {
+    top: 42%;
+    left: 59%;
+    width: min(82cqw, 91cqh);
+  }
+
+  .focusPlanetRinged .focusPlanetCanvas {
+    width: min(100cqw, 120cqh);
+  }
+
+  .focusPlanetIdentity {
+    left: auto;
+    right: 0;
+    bottom: 0;
+    max-width: 36vw;
+    padding: 0 10px 0 0;
+    border: 0;
+    border-inline-end: 1px solid #c0d7f76b;
+    text-align: right;
+  }
+
+  .zen .scene > .focusPlanetArt {
+    inset-block-start: 24px;
+    height: 31%;
+  }
+}

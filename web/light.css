@@ -1,0 +1,357 @@
+/* Orbit 4. One exposed photographic plate and one lightweight particle pass. */
+body[data-page=system]::before,body.light[data-page=system]::before,body[data-page=system].starTheater::before{
+ background:#030717 url(assets/lumen/drift.webp) center center/cover no-repeat;
+}
+.systemPlot .planet .lunar{background-image:radial-gradient(ellipse at 78% 50%,transparent 12%,#10132340 48%,#020308e6 72%),url(assets/lumen/s8.webp)}
+.systemPlot .core{background-image:radial-gradient(circle at 48% 45%,#ffed9c58,transparent 54%,#ff8b2526 65%,#fff6b7b0 71%),url(assets/lumen/s9.webp)}
+body[data-page=system] .systemPlot .tracks{stroke:#96b3e244;stroke-width:.89}
+.systemPlot .core.starReady{background:none;box-shadow:0 0 5px 2px #ffe1a0ce,0 0 20px 4px #ff9d46a8,0 0 53px 22px #ff863735,0 0 103px 43px #fc6d1921,0 0 191px 62px #ff9c3814}
+.systemPlot .solarStarCanvas{filter:none}
+.systemPlot .core.starReady:after{display:block;height:1px;width:525%;left:-212%;top:50%;background:linear-gradient(90deg,transparent,#f9b97865 40%,transparent 41%,transparent 59%,#ffc77865 60%,transparent);opacity:.55}
+.systemPlot .planet .planetLabel{padding:5px 9px 5px 11px;color:#edf5ff;background:#070e1ed9;border:1px solid #abc7f42b;font-size:clamp(12px,1.06vw,15px);box-shadow:0 2px 16px #0005;letter-spacing:-.012em;-webkit-backdrop-filter:none;backdrop-filter:none}
+.systemPlot .planet.current .planetLabel{border-color:color-mix(in srgb,var(--hue) 48%,#fff1);color:#edf6ff}
+.systemPlot .planet .planetLabel b{font-size:.83em;color:#9fb8df}
+.systemPlot .planet.current .sphere:after{content:"";position:absolute;display:block;inset:-6px;opacity:.84;border:.8px solid color-mix(in srgb,var(--hue) 69%,transparent);border-radius:50%;box-shadow:0 0 12px color-mix(in srgb,var(--hue) 30%,transparent);transition:opacity .3s}
+.systemPlot .planet[data-body="5"].current .sphere:after{opacity:0}
+.systemPlot .planet .sphere{transition:scale .38s cubic-bezier(.18,.75,.2,1)}
+.systemPlot .planet:hover .sphere{scale:1.085}
+.systemPlot .planet .emptyMark{background:#10182d85;color:#fff;border:1px solid #d7f6ff64;transition:opacity .24s}
+.systemPlot .planet:is(:hover,:focus-visible) .planetLabel{background:#11213bea;border-color:#bcdeff75;color:white}
+.system .orbitControls,.system .systemPages,.system .dayOpen,.system .dayTimer{background:#091426cf;border:1px solid #b9d4ff35;-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:0 3px 20px #0003,inset 0 1px 0 #b7d4ff0c}
+.system .orbitControls button,.system .systemPages button{min-width:29px;height:29px}
+.system .orbitControls button:hover,.system .systemPages button:hover{color:#fff;background:#459cfa29}
+.orbitView[data-angle="1"] svg{transform:rotate(20deg)}
+.orbitView[data-angle="2"] svg{transform:rotate(-20deg)}
+.viewerSky{background:linear-gradient(180deg,#040a15a8,transparent 40%,#02071596),url(assets/lumen/drift.webp) center/114% auto no-repeat,#030713}
+@media(max-aspect-ratio:7/5){.viewerSky{background-size:auto,auto 114%}}
+@media(prefers-reduced-motion:no-preference){
+ .systemPlot:not(.motionOff) .planet.current .sphere:after{animation:signal 4s ease-in-out infinite alternate}
+
+ .orbitView svg{transition:transform .45s ease}
+}
+@keyframes signal{from{opacity:.38}to{opacity:.96}}
+
+
+/* Navigation and the desk */
+:root{--bg:#060910;--card:#0b111d;--top:#101a2a;--stroke:#accef722;--line:#b7d5ff17;--fill:#c0dcff0b;--hover:#b2d3ff14;--text:#f1f6ff;--sub:#b2bfd5;--muted:#93a2bb;--blue:#99d4ff;--purple:#d3b6ff;--warm:#ffa689;--track1:#202f47;--track2:#2b293f;--round:21px}
+body{background-image:radial-gradient(ellipse at 68% 7%,#101b32,transparent 61%);background-attachment:scroll}
+body:not(.light) .surface,body:not(.light) dialog:not(.planetDialog){background:linear-gradient(140deg,#101928 0%,#0c1320 57%,#0a101b);box-shadow:inset 0 1px #c6d8f206,0 10px 25px #0001}
+body:not(.light) .summary{background:radial-gradient(ellipse at 10% 94%,#29538738,transparent 63%),linear-gradient(120deg,#101b30,#0c1321)}
+body:not(.light) .recent{background:radial-gradient(ellipse at 100% 90%,#2f30512b,transparent 68%),linear-gradient(128deg,#101929,#0b111b)}
+body:not(.light) .dateLabel,body.light .dateLabel{color:#ecf4ff}
+#bar nav,#bar .tools>button:not(.add),.glass{background:#0c1525d9;border-color:#c5d7ff2b;box-shadow:inset 0 1px #e5eeff09,0 3px 12px #0002;backdrop-filter:none;-webkit-backdrop-filter:none}
+#bar nav{padding:4px}
+#bar nav button{position:relative;isolation:isolate;color:#c3cfe3;font-weight:480}
+#bar nav button.selected{background:none;box-shadow:none;color:white}
+#bar nav button.selected svg{color:#addefe}
+.navComet{pointer-events:none;position:absolute;inset:0;z-index:-1;border-radius:24px;background:linear-gradient(158deg,#344a68bd,#192943cf);border:1px solid #b9deff36;box-shadow:0 3px 10px #01081438,inset 0 .5px #d5efff1c;transform-origin:0 50%}
+.navComet:after{content:"";height:1.5px;position:absolute;left:26%;right:26%;bottom:-1px;background:linear-gradient(90deg,transparent,#a7e2ff 50%,transparent);box-shadow:0 0 9px #7ec8ff4d}
+.brand{gap:11px}
+.brand .wordmark,.flightIdentity .wordmark{font-weight:680;font-size:14px;letter-spacing:.125em;text-align:left;line-height:1.18;white-space:nowrap}
+.wordmark>span{text-transform:uppercase}
+.wordmark>small{display:block;font-size:11.5px;line-height:1.26;margin-top:2px;font-weight:510;letter-spacing:.013em;color:#c6d8ee}
+.brand>svg,.flightIdentity>svg,.aboutOrbit>svg{flex:none}
+@media(min-width:1001px) and (max-width:1080px){body.host .brand .wordmark{display:none}}
+@media(max-width:395px){.brand .wordmark{display:none}}
+.brand svg{filter:drop-shadow(0 0 9px #75c6ff40);overflow:visible}
+.brand .brandOrbit{transform-origin:22px 22px;transform:rotate(-37deg);transition:transform .76s cubic-bezier(.2,.72,.18,1)}
+.brand:hover .brandOrbit{transform:rotate(-217deg)}
+#bar .tools>button:not(.add):hover,.glass:hover{background:#192a40ed;box-shadow:inset 0 1px #fff1}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline-width:2px;outline-offset:2px}
+.primary,.launch,.tools .add{background:linear-gradient(124deg,#fff 0%,#e7f4ff 58%,#bfdfff 110%);box-shadow:inset 0 1px 1px #fff,0 6px 24px #82bcff1a}
+.launch{min-height:45px}
+.launch button{height:45px;font-size:14.5px}
+.launch button+button{font-size:13.5px}
+.hero{height:clamp(386px,48.6vh,622px)}
+.hero,.sky{background-color:#030711}
+.hero>.sky.cinematic img,body.zen .hero .sky.cinematic img{
+ display:block;position:absolute;inset:0;margin:0;min-width:0;max-width:none;width:100%;height:100%;object-fit:cover;object-position:67% 49%;
+ transform:none;-webkit-mask-image:none;mask-image:none
+}
+body[data-world=frost] .hero>.sky.cinematic img{object-position:70% 52%}
+body[data-world=spiral] .hero>.sky.cinematic img{object-position:68% 48%}
+.hero .sky:after,.light .hero .sky:after{background:linear-gradient(90deg,#01050df2 0%,#030812b0 21%,#03081126 53%,transparent 80%),linear-gradient(180deg,#020615aa 0,transparent 30%,transparent 73%,var(--bg) 100%)}
+.hero .sky.cinematic:after{background:linear-gradient(90deg,#02060ebe 0%,#02061072 25%,transparent 54%),linear-gradient(180deg,#020615a6 0%,transparent 31%,transparent 68%,var(--bg) 100%)}
+body.light .hero .sky.cinematic:after{background:linear-gradient(90deg,#02060ed6,transparent 65%),linear-gradient(180deg,#01050985,transparent 28%,transparent 80%,#04081194)}
+.heroText{padding-left:clamp(4px,1.2vw,26px)}
+.dateLabel{font-weight:480;letter-spacing:.005em;font-size:clamp(14px,1.2vw,18px)}
+.dateLabel svg,.scene .selectTask svg{color:#a0d8ff}
+#clock{font-size:clamp(95px,min(9.85vw,14.9vh),164px);line-height:1.03;letter-spacing:-.061em;margin:5px 0 24px -.045em;font-weight:225;text-shadow:0 3px 26px #9ccfff17;color:#f2f9ff}
+#clock span{display:inline-block}
+#clock .colon{font-weight:225;position:relative;top:-.041em;padding-inline:.04em .061em;color:#c6e4ff}
+.upNext,.sessionName{max-width:100%;min-height:25px;margin:16px 0 0 1px;gap:9px;color:#d7e5fa;font-size:13px;font-weight:450;letter-spacing:0;text-align:left}
+.upNext span,.sessionName{max-width:min(340px,31vw);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.upNext b{margin-right:2px;letter-spacing:.02em;font-variant-numeric:tabular-nums;color:#b4dcff;font-size:12px;font-weight:580}
+.upNext svg{color:#9ec7ea}
+.upNext:hover{color:#fff}
+.upNext:hover .i-chevron-right{translate:2px}
+.landscape{bottom:clamp(30px,4.8vh,58px)}
+.landscape .worldName{font-weight:480;letter-spacing:0;margin-right:6px;background:#060e1bcc}
+.landscape .worldName span{display:inline}
+.landscape button:not(.worldName){width:19px}
+.landscape button:not(.worldName)>span:only-child{width:11px;height:3px;background:#b9cce775}
+.landscape button.lit:not(.worldName)>span:only-child,.landscape button:not(.worldName):hover>span:only-child{background:#f2faff;box-shadow:0 0 8px #a8d4ff72}
+.gallery .worldChoices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:12px}
+.gallery .worldChoices button{height:auto;aspect-ratio:2.35;min-height:92px;padding:0 13px;border-radius:14px;isolation:isolate}
+.gallery .worldChoices button.chosen{border-color:#a1d5ff}
+.gallery .worldChoices button b{font-size:13px;font-weight:570;text-shadow:0 1px 6px #030611}
+.gallery .worldChoices img{width:100%;height:100%;object-position:65% 50%;opacity:.86;transition:scale .56s cubic-bezier(.2,.76,.19,1)}
+.gallery .worldChoices button:hover img{scale:1.06}
+.gallery .scenePref{margin-top:10px}
+.sceneTabs{display:flex;gap:4px}
+.sceneTabs button{padding:0 12px;height:34px;border-radius:12px}
+.sceneTabs button.active{color:var(--blue);background:var(--hover)}
+.surface .sectionhead h2,.recent .sectionhead h2 button{font-size:19px;font-weight:570;letter-spacing:-.024em}
+.surface .count{font-size:12px;font-weight:540;min-width:23px;line-height:22px;padding:0 7px;color:var(--blue);border-radius:12px;background:#71aeff18;text-align:center}
+.surface .sectionhead{min-height:34px}
+.surface .sectionhead .ib{color:var(--sub)}
+.statbody .rings{width:clamp(112px,9.55vw,151px);max-width:44%;flex-shrink:0}
+.statbody .metrics{flex:1;min-width:0}
+.meterPlanet{transform-origin:68px 68px;transform:rotate(-24deg);transition:transform 1s cubic-bezier(.2,.72,.23,1)}
+.statbody:hover .meterPlanet{transform:rotate(14deg)}
+.starMeter{overflow:visible;color:#a0c5fa}
+.summary .metrics strong{font-size:22px;margin-top:2px;font-weight:540}
+.meta .project i{box-shadow:0 0 7px color-mix(in srgb,var(--dot) 40%,transparent)}
+.task .startTask{border-color:var(--stroke);color:var(--sub);background:#aecfff07}
+.task:hover .startTask{background:#a4ceff1c;color:var(--blue)}
+.task .taskName:hover,.recentRow:hover>span{color:var(--blue)}
+.orbitPing{position:fixed;width:22px;height:22px;border:1.4px solid #9cdffd;border-radius:50%;box-shadow:0 0 6px #83d6ff6e;pointer-events:none;z-index:25}
+@media(min-width:1024px){
+ .hero>.scene{padding-top:55px}
+ .hero:not(.immersion) .heroText{padding-top:7px}
+ .deck{gap:21px}
+ .surface.queue,.surface.sessions{padding:22px clamp(22px,1.95vw,34px)}
+ .task:not(.done) .tick span{transition:background .2s,border-color .2s}
+ .tick:hover span{background:#75aafa30}
+}
+@media(min-width:736px){
+ body[data-page=home].scrolled #bar,body[data-page=notes].scrolled #bar,body[data-page=plan].scrolled #bar,body[data-page=focus].scrolled #bar{background:#070e1afd;backdrop-filter:none;-webkit-backdrop-filter:none}
+}
+/* The chronometer. Its scale is sized to the hero instead of the window. */
+.hero.immersion{height:clamp(460px,61vh,796px)}
+.immersion .heroText{--face:min(34vw,44vh,470px);position:relative;max-width:48%;width:44%;padding:0;align-items:center;justify-content:center;isolation:isolate}
+.immersion .scene{padding-top:77px}
+.immersion .dateLabel{position:relative;font-size:14px;gap:8px;margin:0 0 5px}
+.chronometer{position:relative;display:grid;place-items:center;min-height:0;margin:0;isolation:isolate;pointer-events:none;width:100%}
+.immersion #clock{font-size:calc(var(--face) * .242);margin:0;line-height:1.075;letter-spacing:-.063em;font-weight:230;font-variant-numeric:tabular-nums}
+.watchDial{position:absolute;display:block;z-index:-1;pointer-events:none;width:var(--face);height:var(--face);top:50%;left:50%;transform:translate(-50%,-44%);overflow:visible;opacity:.9}
+.running .watchDial{opacity:1}
+.immersion .timeProgress{display:none}
+.immersion .selectTask,.immersion .chosenTask{margin:10px 0 0;max-width:70%;width:auto;min-height:32px;line-height:1.5;display:flex;align-items:center;justify-content:center;color:#d9e9ff;letter-spacing:0;font-size:14px}
+.immersion .selectTask select{padding:6px 23px;max-width:100%;min-height:34px;color:#e0edff;text-align-last:center}
+.immersion .chosenTask{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:block;max-width:65%;text-align:center;line-height:32px;min-height:32px}
+.immersion .heroText>.launch,.immersion .heroText>.actions{position:absolute;top:calc(50% + var(--face) * .313);left:50%;transform:translateX(-50%);width:max-content;max-width:unset}
+.immersion .heroText>.actions{display:flex;gap:9px}
+.immersion .heroText>.actions button{font-size:14px;min-height:43px;padding-inline:18px}
+.immersion .heroText>.actions button.ghost{background:#0a1527ee}
+.immersion .heroText>.actions .primary{background:#e8f3ff;color:#14213a}
+.immersion .heroText>.launch{height:44px;min-height:44px}
+.immersion .heroText>.launch button{height:44px}
+.immersion .zenToggle{right:0;top:95px}
+body.zen .hero.immersion{height:100dvh}
+body.zen .immersion .scene{padding-top:0}
+body.zen .immersion .heroText{--face:min(40vw,68vh,580px)}
+body.zen .immersion .zenToggle{top:44px}
+.immersion.focusPlanetActive .sky{display:none}
+.focusPlanetActive .twilight{display:none}
+.immersion.paused .watchDial,.immersion.paused .watchMarker{opacity:.64}
+.dayRecord{height:91px;width:100%;display:flex;justify-content:space-between;align-items:end;gap:clamp(6px,1vw,19px);margin-top:16px;border-top:1px solid var(--line);padding:15px 6px 0}
+.dayRecord>span{display:grid;justify-items:center;width:100%;gap:5px}
+.dayRecord i{display:flex;height:45px;width:8px;flex-direction:column-reverse;border-radius:8px;background:var(--line)}
+.dayRecord b{border-radius:8px;background:linear-gradient(to right,#799cef,#8ad2f1);transition:opacity .28s}
+.dayRecord span:last-child b{background:#c3eaff;box-shadow:0 0 8px #7cd5ff42}
+.dayRecord small{font-size:11px;color:var(--sub);font-weight:510}
+.dayRecord:hover b{opacity:.82}
+/* One transparent renderer, never one backing store per star. */
+.nightPass{display:block;position:absolute;inset:0 auto auto 0;width:0;height:0;z-index:3;pointer-events:none;contain:strict;transform:translateZ(0)}
+@media(prefers-reduced-motion:no-preference){
+ body:not([data-low-motion]) .running .watchMarker>g>circle:first-child{animation:pulseStar 1.7s ease-in-out infinite alternate}
+ .quietSky .watchMarker>g>circle{animation-play-state:paused!important}
+}
+@keyframes pulseStar{0%,100%{opacity:.14}49%{opacity:.95}}
+@media(max-width:1130px){
+ .hero{height:clamp(360px,47.4vh,438px)}
+ .immersion .heroText{--face:min(35vw,48vh,387px)}
+ .hero.immersion{height:clamp(455px,62vh,665px)}
+ .immersion .selectTask,.immersion .chosenTask{font-size:13px;margin-top:4px}
+}
+@media(max-width:950px) and (min-width:736px){
+ .immersion .heroText{--face:min(40vw,49vh);max-width:50%;width:49%}
+ .immersion .dateLabel{font-size:13px}
+ .immersion .heroText>.actions button{padding-inline:13px;font-size:13px}
+ .heroText #clock{font-variant-numeric:tabular-nums}
+ .immersion .heroText>.launch button{padding-inline:15px}
+ .hero:not(.immersion) #clock{font-size:min(10vw,97px)}
+ .immersion .scene{padding-top:53px}
+ .immersion .zenToggle{top:79px}
+ .summary .metrics strong{font-size:20px}
+ .immersion .heroText>.launch,.immersion .heroText>.actions{top:calc(50% + var(--face) * .318)}
+}
+@media(max-height:735px) and (min-width:736px){
+ .immersion .heroText{--face:min(39vw,47.2vh)}
+ .immersion .scene{padding-top:46px}
+ .hero.immersion{height:min(77vh,455px)}
+ .immersion .selectTask,.immersion .chosenTask{margin-top:4px}
+ .immersion .dateLabel{font-size:13px}
+ .hero:not(.immersion){height:345px}
+ .hero:not(.immersion) #clock{font-size:81px;margin-bottom:17px}
+ .hero:not(.immersion) .upNext{margin-top:12px}
+}
+@media(max-width:735px){
+ .hero:not(.immersion){height:385px}
+ .hero>.sky.cinematic img{object-position:62% 55%}
+ .hero .sky.cinematic:after,.light .hero .sky.cinematic:after{background:linear-gradient(90deg,#02060de6,transparent 82%),linear-gradient(180deg,#0106156b,transparent 32%,var(--bg) 100%)}
+ .hero .heroText{padding:0}
+ .hero>.scene{align-items:center;padding-top:37px}
+ .hero:not(.immersion) #clock{font-size:clamp(68px,13.5vw,92px);line-height:1.04;margin:5px 0 17px}
+ .hero:not(.immersion) .landscape{bottom:10px}
+ .upNext span{max-width:41vw}
+ .hero.immersion{height:545px}
+ .immersion .heroText,body.zen .immersion .heroText{--face:min(84vw,332px);width:100%;max-width:none;padding:0;align-items:center}
+ .immersion .heroText>.actions button{padding-inline:13px}
+ .immersion .dateLabel{font-size:13px}
+ .immersion .heroText>.actions,.immersion .heroText>.launch{top:calc(50% + var(--face)*.36)}
+ .immersion .landscape{bottom:14px}
+ .immersion .zenToggle{top:73px}
+ .immersion .sky:after,.immersion .sky.cinematic:after{background:linear-gradient(180deg,#02061080,#03091588 55%,var(--bg))}
+ .worldName{font-size:12px!important;margin-right:3px}
+ .gallery .worldChoices{gap:7px}
+ .gallery .worldChoices button{aspect-ratio:1.6;min-height:99px}
+ .gallery .worldChoices button b{font-size:12px!important;white-space:normal;text-align:left}
+ #bar nav{background:#0b1323f7}
+}
+body[data-page=system][data-field=cloudbank]::before,
+body.light[data-page=system][data-field=cloudbank]::before{
+ background:linear-gradient(180deg,#01061370,transparent 19%,transparent 81%,#01040c59),#020714 url(assets/cloudbank.webp) center/cover no-repeat
+}
+body[data-page=system][data-field=veil]::before,body.light[data-page=system][data-field=veil]::before{
+ background:linear-gradient(180deg,#030a1ba1,#02081152 44%,#0208157d),#030712 url(assets/veil.webp) center/cover no-repeat
+}
+.gallery .sceneTabs button:not(.active){color:var(--sub)}
+.gallery .sceneTabs button.active:focus-visible{outline:none}
+.gallery .sceneTabs button.active:focus-visible:after{box-shadow:0 0 5px #8bceff65}
+.gallery .dialogBody{padding-top:12px}
+@media(max-width:820px){.dayOpen{padding-inline:9px}.system .orbitControls button,.system .systemPages button{min-width:26px;width:26px}.system .orbitControls .orbitSpeed{min-width:31px}}
+@media(max-width:525px){body[data-page=system] .spaceField .mapfoot{gap:4px;inset-inline:10px}.system .dayOpen>span{display:none}.system .mapfoot .dayDock{gap:4px}.system .orbitControls button,.system .systemPages button{min-width:23px;width:23px}.system .orbitControls button svg{width:13px}.system .dayTimer,.system .dayOpen{padding-inline:6px}}
+
+/* Mac panels and key equivalents */
+body:not(.light) dialog:not(.planetDialog)>.dialogTop,body:not(.light) dialog:not(.planetDialog) .dialogFoot{background:#0e1828}
+body:not(.light) dialog:not(.planetDialog){box-shadow:0 24px 68px #0007,inset 0 1px #c7e3ff0f;border-color:#bedeff2a}
+body:not(.light) dialog:not(.planetDialog)>.dialogTop{border-bottom:1px solid var(--line);padding-bottom:16px}
+body:not(.light) dialog:not(.planetDialog) .dialogBody{padding-top:15px}
+.dialogTop h2{letter-spacing:-.025em;font-weight:570}
+.choice .i:first-child{color:var(--blue)}
+.choice small{line-height:1.5}
+.choice kbd{flex:none}
+.keyGroup,.credit{display:grid;gap:8px;padding-bottom:17px}
+.keyGroup+.keyGroup,.credit+.credit{border-top:1px solid var(--line);padding-top:17px}
+.keyGroup h3,.credit h3{font-size:14px;font-weight:580;margin:0 0 2px;letter-spacing:-.01em}
+.keyGroup p{display:flex;align-items:center;justify-content:space-between;gap:10px;color:var(--sub);font-size:13px}
+.keyGroup kbd{padding:4px 8px;background:var(--fill);border:1px solid var(--stroke);font-size:12px;min-width:40px;border-radius:7px;text-align:center;white-space:nowrap;color:var(--text)}
+.credit p{font-size:13px;line-height:1.55;color:var(--sub)}
+.credit a{font-size:13px;display:inline-flex;width:fit-content;align-items:center;gap:6px;color:var(--blue)}
+.credit a:hover{text-decoration:underline}
+.aboutOrbit{display:flex;align-items:center;gap:16px;padding:19px 18px;margin-bottom:19px;border-radius:16px;color:white;background:linear-gradient(90deg,#060b19,transparent),url(assets/lumen/dawn-mini.webp) center/cover}
+.aboutOrbit strong{display:block;font-size:21px;line-height:1.23;text-wrap:balance;letter-spacing:-.025em;margin-bottom:4px}
+.aboutOrbit small{display:block;font-size:12px;color:#d2e3fb}
+@media(prefers-reduced-motion:no-preference){
+ .settings .choice,.paletteDialog .choice{transition:background .18s ease-out}
+ .choice:hover .i:first-child{transform:translateY(-1px)}
+}
+.systemPlot .core[data-a=cruise]{display:block;border-radius:50%;pointer-events:auto;cursor:pointer;touch-action:manipulation;padding:0;transition:box-shadow .3s}
+.systemPlot .core[data-a=cruise]:focus-visible{outline:2px solid #fff6b6;outline-offset:9px}
+.systemPlot .core[data-a=cruise]:active{scale:.985}
+.systemPlot .core[data-a=cruise]:hover,.systemPlot.flying .core.starReady{
+ box-shadow:0 0 10px 3px #ffe2a2bf,0 0 26px 8px #ffae4b88,0 0 66px 30px #ff89334b,0 0 152px 63px #ff692923
+}
+/* Visible paths are drawn in the dust pass. A sleeping map uses the light SVG. */
+.systemPlot:not(.atRest) .tracks{display:none}
+.systemPlot.flying .tracks{visibility:hidden}
+.focusPlanetCanvas{z-index:1}
+.focusPlanetArt .focusPlanetIdentity{z-index:3}
+.focusMoon{position:absolute;top:46%;left:54%;display:block;width:clamp(14px,4.25cqw,34px);aspect-ratio:1;pointer-events:none;background:radial-gradient(ellipse at 32% 27%,#f9f4ea18,transparent 22%,#05091672 43%,#070b19db 66%,#040917f2 79%),url(assets/lumen/s8.webp) center/cover;border-radius:50%;box-shadow:inset .6px .6px 1px #f0f6ff75,0 0 5px #a2d5ff25}
+.focusPlanetArt:not([data-body="2"]) .focusMoon{width:clamp(11px,3.1cqw,25px);background-image:radial-gradient(ellipse at 32% 27%,#f2d29e80,transparent 18%,#12111a99 47%,#050815e8 78%),url(assets/lumen/s0.webp)}
+@media(max-width:735px){.focusMoon{left:59%;top:42%}}
+@media(min-width:736px) and (max-height:680px){
+ .focusPlanetArt .focusPlanetCanvas:not(.focusPlanetRinged .focusPlanetCanvas){width:min(90cqw,69cqh)}
+ .focusPlanetCanvas,.focusMoon{top:48%}
+}
+@media(prefers-reduced-motion:reduce){.systemPlot .planet .sphere,.brand .brandOrbit{transition:none!important}}
+#bar nav [data-countdown] span{min-width:65px;font-variant-numeric:tabular-nums;letter-spacing:.025em;color:#9ee6f7}
+#bar nav [data-countdown=paused] span{color:#ffcf95}
+#bar nav [data-countdown=running] svg{color:#91def5}
+.exhibit[data-urgency="0"],.hotspot[data-urgency="0"],.rescueRow[data-urgency="0"]{--signal-rgb:113 191 255;--signal-ink:#acdfff}
+.exhibit[data-urgency="1"],.hotspot[data-urgency="1"],.rescueRow[data-urgency="1"]{--signal-rgb:249 202 122;--signal-ink:#ffdb9b}
+.exhibit[data-urgency="2"],.hotspot[data-urgency="2"],.rescueRow[data-urgency="2"]{--signal-rgb:255 152 91;--signal-ink:#ffbd98}
+.exhibit[data-urgency="3"],.hotspot[data-urgency="3"],.rescueRow[data-urgency="3"]{--signal-rgb:255 103 82;--signal-ink:#ffb8a7;--signal-beat:1.95s}
+.rescueItem.picked{background:linear-gradient(110deg,#80a3cc18,#8fbefe06);border-color:#adcefb38;box-shadow:inset 2px 0 #8dbbff}
+.rescueItem.picked:has([data-urgency="3"]){background:linear-gradient(110deg,#d95a3b1d,#a4504c08);border-color:#ffa99341;box-shadow:inset 2px 0 #e27868}
+.rescueItem.picked:has([data-urgency="1"],[data-urgency="2"]){background:linear-gradient(110deg,#ffa74918,#a46d5005);border-color:#ffce922d;box-shadow:inset 2px 0 #f4bc77}
+.rescuePanel{background:linear-gradient(139deg,#131f32f7,#0a121ef5 84%);border-color:#c3deff33}
+.rescuePanel .zoneToken{border-radius:8px;font-size:11px}
+.planetTasksHeading .rescueNew{border-radius:24px;font-size:13px;padding-inline:13px}
+.rescuePanel .saveMeter i{background:linear-gradient(90deg,#769cff,#9aecfa)}
+.lensButtons,.rescueVisibility,.planetDialog .dialogTop .close{background:#0d1a2fe6;backdrop-filter:none;-webkit-backdrop-filter:none}
+.exhibit .objectInfo .littleOrbit{letter-spacing:.12em;color:#bedaf8}
+body[data-field=cloudbank] .viewerSky{background-image:linear-gradient(180deg,#0307134f,transparent 31%,#03091665),url(assets/cloudbank.webp)}
+body[data-field=veil] .viewerSky{background-image:linear-gradient(180deg,#03071379,transparent 31%,#030916a0),url(assets/veil.webp)}
+@media(prefers-reduced-motion:no-preference){
+ body:not([data-low-motion]) .exhibit:not(.naturalView) .rescuePanel{animation:panelArrival .47s cubic-bezier(.2,.71,.24,1) both}
+ body:not([data-low-motion]) .rescueItem.picked .targetData strong{animation:highlightTask .32s ease-out}
+ body:not([data-low-motion]) .exhibit .saveMeter i{transform-origin:0 50%;animation:saveLine .58s cubic-bezier(.11,.78,.3,1)}
+}
+[data-low-motion] .hotspot *{animation:none!important}
+@keyframes panelArrival{from{opacity:.2;transform:translateX(14px)}to{opacity:1;transform:translateX(0)}}
+@keyframes highlightTask{from{opacity:.35}to{opacity:1}}
+@keyframes saveLine{from{transform:scaleX(.3)}to{transform:scaleX(1)}}
+.immersion .selectTask,.immersion .chosenTask{max-width:min(78%,calc(var(--face)*.675))}
+@media(max-width:735px) and (min-height:556px){
+ .hero.immersion.focusPlanetActive{height:clamp(552px,77dvh,665px)}
+ .focusPlanetActive .scene>.focusPlanetArt{inset:61px 3% auto 3%;width:auto;height:34%}
+ .focusPlanetActive .focusPlanetCanvas,.focusPlanetActive .focusMoon{top:49%;left:55%}
+ .focusPlanetActive .focusPlanetCanvas{width:min(64cqw,104cqh)}
+ .focusPlanetActive .focusPlanetRinged .focusPlanetCanvas{width:min(72cqw,137cqh);left:59%}
+ .focusPlanetActive .focusPlanetIdentity{top:64%;left:1%;bottom:auto;right:auto;max-width:28%;text-align:left;border:0;border-left:1px solid #accbe270;padding-left:9px}
+ .focusPlanetActive .focusPlanetIdentity strong{font-size:13px}
+ .focusPlanetActive .focusPlanetIdentity span{font-size:10px;letter-spacing:.02em}
+ .focusPlanetActive .heroText,body.zen .focusPlanetActive .heroText{position:absolute;width:100%;top:65%;translate:0 -50%;--face:min(70vw,34vh,292px)}
+ .focusPlanetActive .heroText>.launch,.focusPlanetActive .heroText>.actions{top:calc(50% + var(--face)*.365)}
+ .focusPlanetActive .heroText>.actions button{padding-inline:12px;min-height:38px;font-size:13px}
+ .focusPlanetActive .heroText .selectTask,.focusPlanetActive .heroText .chosenTask{font-size:12px;margin-top:0}
+ .focusPlanetActive .dateLabel{margin-bottom:4px;font-size:12px}
+ .focusPlanetActive .landscape{bottom:8px;right:50%;transform:translateX(50%)}
+ .focusPlanetActive .worldName{margin:0;min-width:max-content}
+ body.zen .hero.immersion.focusPlanetActive{height:100dvh}
+ body.zen .focusPlanetActive .heroText{top:66%;--face:min(74vw,41vh,340px)}
+ body.zen .focusPlanetActive .scene>.focusPlanetArt{inset:28px 3% auto;height:39%}
+}
+@media(max-width:735px) and (max-height:555px){
+ .hero.immersion{height:452px}
+ .immersion .heroText,body.zen .immersion .heroText{width:51%;--face:min(41vw,58vh);position:relative}
+ .immersion .heroText>.actions button,.immersion .heroText>.launch button{font-size:11px;padding-inline:10px;gap:6px;height:36px;min-height:36px}
+ .immersion .heroText>.launch,.immersion .heroText>.actions{top:calc(50% + var(--face)*.36);min-height:36px;height:36px}
+ .immersion .selectTask,.immersion .chosenTask,.immersion .dateLabel{font-size:11px;margin:0}
+ .immersion .scene>.focusPlanetArt{inset:12% -3% 14% 49%;height:auto}
+ .focusPlanetActive .focusPlanetIdentity{top:auto;bottom:6%;max-width:93%}
+ .focusPlanetActive .focusPlanetIdentity strong{font-size:13px}
+ .focusPlanetActive .focusPlanetIdentity span{font-size:10px}
+ .immersion .zenToggle{top:64px}
+ .immersion .landscape{bottom:18px}
+}
+
+/* macOS snapshots the actual window after occlusion. Provide a small still
+   rendered by the same globe shader while the 3D buffers are unavailable.
+   Ready planets have neither a loaded overlay nor an extra display layer. */
+.systemPlot .planet .sphere:not(.textured){background:none;box-shadow:none}
+.systemPlot .sphere:not(:has(>canvas))::before,
+.systemPlot.atRest .planet .sphere::before,
+.systemPlot .sphere:has(>canvas[width="1"])::before,
+.globeStage:has(>canvas[width="1"])::before{
+ content:"";display:block;position:absolute;top:50%;left:50%;width:var(--span);height:var(--span);
+ transform:translate(-50%,-50%);pointer-events:none;background:var(--poster) center/contain no-repeat
+}
+.systemPlot.atRest .sphere canvas,.systemPlot .sphere canvas[width="1"],.globeStage canvas[width="1"]{visibility:hidden}
+.systemPlot.atRest .planet .sphere:after{animation-play-state:paused!important}
+.systemPlot.atRest .core.starReady{box-shadow:0 0 10px #ffd87c98,0 0 32px 12px #ff8e4b52,0 0 120px 36px #ff753726}
+
+.systemPlot.flying.atRest .tracks{visibility:visible}

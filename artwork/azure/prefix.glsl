@@ -1,0 +1,17 @@
+#version 300 es
+precision highp float;
+uniform vec4 u[6];
+uniform sampler2D ship,carrier,sky,stream,globe,cities,rear,altitude,skyline,creature,eruption;
+out vec4 fragColor;
+#define HULL(p) textureLod(ship,p,0.)
+#define CARRIER(p) textureLod(carrier,p,0.)
+#define SKY(p) textureLod(sky,p,0.).rgb
+#define STREAM(p) textureLod(stream,p,0.).rgb
+#define WORLD(p) textureLod(globe,p,0.).rgb
+#define CITIES(p) textureLod(cities,p,0.).rgb
+#define REAR(p) textureLod(rear,p,0.)
+#define ALTITUDE(p) textureLod(altitude,p,0.).rgb
+#define SKYLINE(p) textureLod(skyline,p,0.).rgb
+#define ERUPTION(p) textureLod(eruption,p,0.)
+#define PLATE sampler2D
+#define TAP(t,p) textureLod(t,p,0.)
