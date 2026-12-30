@@ -2,6 +2,10 @@
 
 **Bản 4.4.2 cho Mac Apple Silicon, từ macOS 14.** Mỗi dự án là một hành tinh. Khi bạn nhận việc, phi thuyền rời tàu mẹ. Hoàn thành việc để giải cứu thành phố. Bạn cũng có thể bay tự do với đồng hồ đếm lên.
 
+**[Tải ứng dụng cho Mac](https://github.com/duca52861-dotcom/trung-sinh-toi-dien-cuong-hoc-tap/releases/download/v4.4.2/Trung-sinh-toi-dien-cuong-hoc-tap-4.4.2-macOS-arm64.zip)**　·　[Xem video và các tệp phát hành](https://github.com/duca52861-dotcom/trung-sinh-toi-dien-cuong-hoc-tap/releases/tag/v4.4.2)　·　[Hướng dẫn dựng từ mã nguồn](#dựng-ứng-dụng)
+
+![Phi thuyền trở về Cảng Lam Hải sau khi giải cứu thành phố](web/assets/flight/arrival-2.webp)
+
 ## Mở ứng dụng
 
 **Đã có tệp nén dành cho Mac**. Giải nén, kéo ứng dụng vào thư mục Ứng dụng của bạn rồi mở bằng Finder. Bản thử này dùng chữ ký cục bộ. Nếu tải qua Internet, macOS có thể chặn lần mở đầu vì chưa có chữ ký Developer ID và chưa được Apple công chứng. Xem [hướng dẫn của Apple](https://support.apple.com/en-us/102445).
@@ -19,7 +23,7 @@ Thư mục `web` có sẵn mọi tài nguyên cần dùng, gồm tàu mẹ, phi 
 
 Trên máy mới, kho cá nhân trống. Chọn **Tập trung** để bay ngay, hoặc tạo dự án để mở nhiệm vụ. Nếu đã dùng Orbit trên cùng tài khoản Mac, hãy thoát bản cũ trước khi mở bản này. Hai tên dùng chung kho cục bộ. Sao lưu bằng **Cài đặt → Sao lưu ra tệp** trước khi chuyển máy. Tệp khôi phục sẽ thay thế dữ liệu trên máy đích.
 
-Không đưa tệp sao lưu cá nhân vào kho mã nguồn. Có thể đính kèm tệp `macOS-arm64.zip` ở [GitHub Releases](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases) để người dùng chọn giữa ứng dụng và mã nguồn.
+Nhiệm vụ, ghi chú và lịch sử học được lưu riêng trên máy. Khi chia sẻ dự án, hãy giữ tệp sao lưu cá nhân bên ngoài kho mã nguồn.
 
 Mở **Dự án** để xem Hệ Mặt Trời. Hành tinh chưa có dự án sẽ trống. Bấm vào một hành tinh, nhập tên, lưu rồi chọn **Thêm việc**. Tên chỉ xuất hiện khi bạn lưu dự án. Dữ liệu và đồ họa đều ở trên Mac. Ứng dụng hoạt động ngoại tuyến. Các liên kết bạn chủ động mở sẽ dùng trình duyệt mặc định.
 
